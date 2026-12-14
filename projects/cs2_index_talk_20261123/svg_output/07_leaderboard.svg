@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="186" height="28" rx="14" fill="#1E293B"/>
+    <text x="149" y="56" font-size="14" font-weight="bold" fill="#34D399" text-anchor="middle">04 · 实验结果与复盘</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">07 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#34D399"/>
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">回归预测主结果：1 / 7 / 30 天预测全面跑赢基线</text>
+  </g>
+
+  <g id="leaderboard-panel" data-pptx-bounds="56 142 752 510">
+    <rect x="56" y="142" width="752" height="510" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <image href="../images/dark_leaderboard.png" x="68" y="152" width="728" height="475" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <g id="kpi-h1" data-pptx-bounds="832 142 392 146">
+    <rect x="832" y="142" width="392" height="146" rx="10" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <text x="856" y="176" font-size="17" font-weight="bold" fill="#38BDF8">未来 1 天预测 · 加权平均融合最优</text>
+    <text x="856" y="236" font-family="Consolas, Microsoft YaHei, monospace" font-size="48" font-weight="bold" fill="#34D399">-15.7%</text>
+    <text x="1056" y="226" font-size="16" fill="#94A3B8">相对基线误差降幅</text>
+    <text x="856" y="270" font-size="16" fill="#E2E8F0">测试集误差 MAPE = <tspan font-family="Consolas, Microsoft YaHei, monospace" font-weight="bold">0.498%</tspan>（统计显著）</text>
+  </g>
+
+  <g id="kpi-h7" data-pptx-bounds="832 302 392 146">
+    <rect x="832" y="302" width="392" height="146" rx="10" fill="#162032" stroke="#F59E0B" stroke-opacity="0.75" stroke-width="1.5"/>
+    <text x="856" y="336" font-size="17" font-weight="bold" fill="#F59E0B">未来 7 天预测 · PCA + KNN 最优</text>
+    <text x="856" y="396" font-family="Consolas, Microsoft YaHei, monospace" font-size="48" font-weight="bold" fill="#F59E0B">-30.5%</text>
+    <text x="1056" y="386" font-size="16" fill="#94A3B8">远超计划书 15% 目标</text>
+    <text x="856" y="430" font-size="16" fill="#E2E8F0">测试集误差 MAPE = <tspan font-family="Consolas, Microsoft YaHei, monospace" font-weight="bold">1.690%</tspan>（统计显著）</text>
+  </g>
+
+  <g id="kpi-h30" data-pptx-bounds="832 462 392 146">
+    <rect x="832" y="462" width="392" height="146" rx="10" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <text x="856" y="496" font-size="17" font-weight="bold" fill="#34D399">未来 30 天预测 · PCA + KNN 最优</text>
+    <text x="856" y="556" font-family="Consolas, Microsoft YaHei, monospace" font-size="48" font-weight="bold" fill="#34D399">-52.7%</text>
+    <text x="1056" y="546" font-size="16" fill="#94A3B8">相对基线误差腰斩</text>
+    <text x="856" y="590" font-size="16" fill="#E2E8F0">测试集误差 MAPE = <tspan font-family="Consolas, Microsoft YaHei, monospace" font-weight="bold">3.878%</tspan>（统计显著）</text>
+  </g>
+
+  <g id="question-hook" data-pptx-bounds="832 616 392 40">
+    <use data-icon="tabler-filled/bulb" x="836" y="621" width="22" height="22" fill="#F59E0B"/>
+    <text x="866" y="641" font-size="16" fill="#F59E0B" font-weight="bold">思考：为什么预测 30 天反而赢基线 52.7%？</text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1"/>
+    <text x="56" y="694" font-size="14" fill="#94A3B8">右侧三组数字均为“按验证集选出最优模型”后在测试集上的真实成绩，不含任何事后挑模型的成分</text>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="186" height="28" rx="14" fill="#1E293B"/>
+    <text x="149" y="56" font-size="14" font-weight="bold" fill="#F59E0B" text-anchor="middle">03 · 课程算法与建模</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">06 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#F59E0B"/>
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">算法原理与实战（二）：Bagging vs Boosting 与模型融合</text>
+  </g>
+
+  <g id="bagging-card" data-pptx-bounds="56 142 570 306">
+    <rect x="56" y="142" width="570" height="306" rx="12" fill="#162032" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect x="80" y="164" width="128" height="28" rx="14" fill="#16324F"/>
+    <text x="144" y="184" font-size="14" font-weight="bold" fill="#38BDF8" text-anchor="middle">Bagging 流派</text>
+    <text x="80" y="226" font-size="24" font-weight="bold" fill="#F1F5F9">决策树 → 随机森林（主攻“降方差”）</text>
+    <text x="80" y="264" font-size="15" fill="#CBD5E1">· <tspan fill="#F1F5F9" font-weight="bold">单棵 CART 树</tspan>：贪心阈值分裂（无需标准化），但深树方差大、<tspan x="80" dy="25">　数据微调结构就会剧变，在高噪行情里极易过拟合。</tspan><tspan x="80" dy="30">· </tspan><tspan fill="#38BDF8" font-weight="bold">双重随机机制</tspan>：Bootstrap 有放回抽样 + 节点分裂随机抽特征，<tspan x="80" dy="25">　</tspan><tspan fill="#F1F5F9" font-weight="bold">并行训练</tspan>多棵“见解不同”的深树取平均，偶然误差互相抵消。<tspan x="80" dy="32" fill="#34D399" font-weight="bold">→ 实战：在噪声最大的 1 天预测上获单模型第 1（-16.5%）</tspan></text>
+  </g>
+
+  <g id="boosting-card" data-pptx-bounds="654 142 570 306">
+    <rect x="654" y="142" width="570" height="306" rx="12" fill="#162032" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect x="678" y="164" width="134" height="28" rx="14" fill="#3B2A14"/>
+    <text x="745" y="184" font-size="14" font-weight="bold" fill="#F59E0B" text-anchor="middle">Boosting 流派</text>
+    <text x="678" y="226" font-size="24" font-weight="bold" fill="#F1F5F9">GBDT 三剑客（主攻“降偏差”）</text>
+    <text x="678" y="264" font-size="15" fill="#CBD5E1">· <tspan fill="#F59E0B" font-weight="bold">串行接力纠错</tspan>：在函数空间做梯度下降，每棵新浅树拟合前一轮<tspan x="678" dy="25">　损失的</tspan><tspan fill="#F1F5F9" font-weight="bold">负梯度（伪残差）</tspan>，按学习率 η 逐步累加预测。<tspan x="678" dy="30">· </tspan><tspan fill="#F1F5F9" font-weight="bold">三大家族齐上阵</tspan>：XGBoost、LightGBM（Optuna 调参）、CatBoost；<tspan x="678" dy="25">　训练标签做 1%/99% 截尾，防暴跌极端点把树叶子值拉偏。</tspan><tspan x="678" dy="32" fill="#34D399" font-weight="bold">→ 扩展：LightGBM 分位数回归区间 + TreeSHAP 归因解释</tspan></text>
+  </g>
+
+  <g id="fusion-card" data-pptx-bounds="56 468 1168 184">
+    <rect x="56" y="468" width="1168" height="184" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <use data-icon="tabler-filled/stack-2" x="80" y="490" width="28" height="28" fill="#F59E0B"/>
+    <text x="118" y="512" font-size="22" font-weight="bold" fill="#F1F5F9">多流派模型融合（加权平均 &amp; Stacking）与一次关键“翻车修正”</text>
+    <text x="80" y="552" font-size="17" fill="#E2E8F0">· <tspan fill="#38BDF8" font-weight="bold">互补融合思路</tspan>：把归纳偏置完全不同的线性、近邻、核方法、随机森林与 GBDT 组合（验证集前 3 加权平均 / 前 5 Stacking）。</text>
+    <text x="80" y="588" font-size="17" fill="#E2E8F0">· <tspan fill="#F87171" font-weight="bold">初版 Stacking 翻车记录</tspan>：第一版元学习器用了无约束的非负岭回归，结果给 KNN 分配了 <tspan font-family="Consolas, Microsoft YaHei, monospace" fill="#F87171" font-weight="bold">3.1</tspan> 的权重（总权重和达 4.3），</text>
+    <text x="80" y="622" font-size="17" fill="#E2E8F0">　直接把预测幅度放大几倍，7 天误差反而比持平基线还差 29%！改为<tspan fill="#34D399" font-weight="bold">权重非负且和为 1 的凸组合（加交叉拟合收缩）</tspan>后立刻恢复稳健。</text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1"/>
+    <text x="56" y="694" font-size="14" fill="#94A3B8">共实现 15 种回归模型（3 基线 + 4 线性 + KNN + SVR + 2 树模型 + 3 GBDT + 2 融合）及对应的分类模型库</text>
+  </g>
+</svg>

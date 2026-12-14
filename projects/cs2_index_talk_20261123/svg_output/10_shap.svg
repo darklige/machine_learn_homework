@@ -1,55 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
-  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#12161C"/>
-  <g id="hud-frame" data-pptx-role="decoration" data-pptx-bounds="20 20 1240 680" stroke="#F5A623" stroke-opacity="0.6" stroke-width="2">
-    <line x1="24" y1="24" x2="60" y2="24"/><line x1="24" y1="24" x2="24" y2="60"/>
-    <line x1="1220" y1="24" x2="1256" y2="24"/><line x1="1256" y1="24" x2="1256" y2="60"/>
-    <line x1="24" y1="696" x2="60" y2="696"/><line x1="24" y1="660" x2="24" y2="696"/>
-    <line x1="1220" y1="696" x2="1256" y2="696"/><line x1="1256" y1="660" x2="1256" y2="696"/>
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="186" height="28" rx="14" fill="#1E293B"/>
+    <text x="149" y="56" font-size="14" font-weight="bold" fill="#34D399" text-anchor="middle">04 · 实验结果与复盘</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">10 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#34D399"/>
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">SHAP 模型归因解释：哪些信号真有用，哪些在“记月份”？</text>
   </g>
-  <g id="header" data-pptx-bounds="56 36 1168 100">
-    <g font-family="Consolas, Microsoft YaHei, monospace" font-size="20">
-      <text x="56" y="62" fill="#F5A623" font-weight="bold">ROUND 10 · 对局：结果与反转</text>
-      <text x="1224" y="62" fill="#8B98A9" text-anchor="end">10 / 17</text>
-    </g>
-    <text x="56" y="116" font-size="44" font-weight="bold" fill="#E6EDF3">模型在看什么？别全信</text>
+
+  <g id="shap-panel" data-pptx-bounds="56 142 660 510">
+    <rect x="56" y="142" width="660" height="510" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <image href="../images/dark_shap_h7.png" x="66" y="158" width="640" height="432" preserveAspectRatio="xMidYMid meet"/>
+    <text x="82" y="626" font-size="14.5" fill="#94A3B8">红点代表该特征当日取值高，蓝点代表取值低；越偏右说明越推高模型对未来 7 天收益的预测</text>
   </g>
-  <g id="shap-panel" data-pptx-bounds="56 136 600 456">
-    <rect x="56" y="136" width="600" height="456" rx="4" fill="#F4F6F8"/>
-    <rect x="56" y="136" width="600" height="30" rx="4" fill="#1C232D"/>
-    <text x="70" y="157" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#8B98A9">fig · SHAP 蜂群图（LightGBM，h=7，测试段）</text>
-    <image href="../images/fig_shap_beeswarm_h7.png" x="68" y="174" width="576" height="408" preserveAspectRatio="xMidYMid meet"/>
+
+  <g id="group-rank" data-pptx-bounds="736 142 488 188">
+    <rect x="736" y="142" width="488" height="188" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <text x="760" y="176" font-size="18" font-weight="bold" fill="#F1F5F9">特征组整体贡献度（mean|SHAP|，h=7）</text>
+
+    <text x="760" y="210" font-size="15" fill="#CBD5E1">竞品热度</text>
+    <rect x="854" y="196" width="262" height="16" rx="4" fill="#64748B"/>
+    <text x="1128" y="210" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" fill="#E2E8F0">0.0131</text>
+
+    <text x="760" y="242" font-size="15" fill="#CBD5E1">价格自身</text>
+    <rect x="854" y="228" width="212" height="16" rx="4" fill="#F59E0B"/>
+    <text x="1078" y="242" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" fill="#F59E0B" font-weight="bold">0.0106</text>
+
+    <text x="760" y="274" font-size="15" fill="#CBD5E1">官方事件</text>
+    <rect x="854" y="260" width="160" height="16" rx="4" fill="#38BDF8"/>
+    <text x="1026" y="274" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" fill="#38BDF8" font-weight="bold">0.0080</text>
+
+    <text x="760" y="306" font-size="15" fill="#94A3B8">其余 5 组</text>
+    <rect x="854" y="292" width="26" height="16" rx="4" fill="#334155"/>
+    <text x="892" y="306" font-size="14" fill="#94A3B8">0.0013（成交量/在线人数/汇率几乎无增量）</text>
   </g>
-  <g id="group-importance" data-pptx-bounds="688 136 536 196">
-    <text x="688" y="160" font-size="20" fill="#8B98A9">特征组 mean|SHAP|（h=7）</text>
-    <g font-size="20" fill="#E6EDF3">
-      <text x="688" y="198">competitor</text><rect x="830" y="182" width="300" height="20" fill="#8B98A9"/>
-      <text x="1140" y="198" font-family="Consolas, Microsoft YaHei, monospace">0.0131</text>
-      <text x="688" y="232">price</text><rect x="830" y="216" width="242.6" height="20" fill="#F5A623"/>
-      <text x="1082.6" y="232" font-family="Consolas, Microsoft YaHei, monospace">0.0106</text>
-      <text x="688" y="266">event</text><rect x="830" y="250" width="183.2" height="20" fill="#F5A623"/>
-      <text x="1023.2" y="266" font-family="Consolas, Microsoft YaHei, monospace">0.0080</text>
-      <text x="688" y="300">其余 5 组</text><rect x="830" y="284" width="30" height="20" fill="#2D3742"/>
-      <text x="870" y="300" font-family="Consolas, Microsoft YaHei, monospace">合计 0.0013</text>
-    </g>
+
+  <g id="shap-true" data-pptx-bounds="736 344 488 152">
+    <rect x="736" y="344" width="488" height="152" rx="12" fill="#162032" stroke="#34D399" stroke-opacity="0.55" stroke-width="1"/>
+    <use data-icon="tabler-filled/circle-check" x="758" y="362" width="22" height="22" fill="#34D399"/>
+    <text x="790" y="380" font-size="18" font-weight="bold" fill="#34D399">经得起检验的 3 条真实规律</text>
+    <text x="758" y="410" font-size="15" fill="#E2E8F0">· <tspan font-weight="bold">合刀更新后长期承压</tspan>：h=30 距更新天数排第 1 且全为负<tspan x="758" dy="26">· </tspan><tspan font-weight="bold">高波动伴随下跌</tspan>：深跌（60日大回撤）后则有短线反弹<tspan x="758" dy="26">· </tspan><tspan font-weight="bold">赛事促销弱季节性</tspan>：临近 Steam 特卖偏涨，Major 后偏冷</text>
   </g>
-  <g id="trust-card" data-pptx-bounds="688 344 264 248">
-    <rect x="688" y="344" width="264" height="248" rx="4" fill="#1C232D" stroke="#3FB950" stroke-opacity="0.6" stroke-width="1"/>
-    <use data-icon="tabler-filled/circle-check" x="704" y="358" width="26" height="26" fill="#3FB950"/>
-    <text x="738" y="378" font-size="20" font-weight="bold" fill="#3FB950">可信的规律</text>
-    <text x="704" y="418" font-size="20" fill="#E6EDF3">汰换更新后长期下行<tspan x="704" dy="44">波动高 → 后续收益低</tspan><tspan x="704" dy="28">深度回撤后有反弹</tspan><tspan x="704" dy="44">临近特卖偏涨、</tspan><tspan x="704" dy="28">Major 后偏跌（弱证据）</tspan></text>
+
+  <g id="shap-suspect" data-pptx-bounds="736 510 488 142">
+    <rect x="736" y="510" width="488" height="142" rx="12" fill="#162032" stroke="#F87171" stroke-opacity="0.55" stroke-width="1"/>
+    <use data-icon="tabler-filled/alert-triangle" x="758" y="528" width="22" height="22" fill="#F87171"/>
+    <text x="790" y="546" font-size="18" font-weight="bold" fill="#F87171">批判性辨析：竞品排第一多半是“伪相关”</text>
+    <text x="758" y="576" font-size="15" fill="#E2E8F0">竞品在线峰值每月才更新一次（训练期仅 12 个取值），<tspan x="758" dy="25">甚至出现“竞品越火 CS2 越涨”的反直觉方向——本质是</tspan><tspan x="758" dy="25">树模型在</tspan><tspan fill="#F59E0B" font-weight="bold">“变相记月份”</tspan>，不能草率当成玩家分流因果！</text>
   </g>
-  <g id="doubt-card" data-pptx-bounds="960 344 264 248">
-    <rect x="960" y="344" width="264" height="248" rx="4" fill="#1C232D" stroke="#E5484D" stroke-opacity="0.6" stroke-width="1"/>
-    <use data-icon="tabler-filled/alert-triangle" x="976" y="358" width="26" height="26" fill="#E5484D"/>
-    <text x="1010" y="378" font-size="20" font-weight="bold" fill="#E5484D">可疑：竞品特征</text>
-    <text x="976" y="418" font-size="20" fill="#E6EDF3">每月才更新一次，<tspan x="976" dy="28">训练段只有 12 个取值</tspan><tspan x="976" dy="44">没有单调关系，</tspan><tspan x="976" dy="28">“竞品越强越涨”反直觉</tspan><tspan x="976" dy="44">消融 4 处结论相反</tspan></text>
-  </g>
-  <g id="takeaway" data-pptx-bounds="56 604 1168 56">
-    <use data-icon="tabler-filled/bulb" x="56" y="614" width="30" height="30" fill="#F5A623"/>
-    <text x="98" y="638" font-size="20" fill="#E6EDF3">竞品特征排第一，多半是在<tspan fill="#F5A623" font-weight="bold">“记住月份”</tspan>，不能当成“竞品分流导致饰品下跌”的证据</text>
-  </g>
-  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 664 1168 42">
-    <line x1="56" y1="672" x2="1224" y2="672" stroke="#2D3742" stroke-width="1"/>
-    <text x="56" y="696" font-size="16" fill="#8B98A9">其余 5 组：volume 0.0008 · players 0.0004 · fx 0.0001 · calendar 0 · regime 0</text>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1"/>
+    <text x="56" y="694" font-size="14" fill="#94A3B8">消融实验同样印证：去掉官方事件特征后 30 天预测误差明显恶化（+1.19 个百分点），而竞品组在验证集与测试集方向不一致</text>
   </g>
 </svg>

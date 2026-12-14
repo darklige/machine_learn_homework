@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <defs>
+    <clipPath id="clip-butterfly-a"><polygon points="64,152 236,152 236,396 64,396"/></clipPath>
+    <clipPath id="clip-butterfly-b"><polygon points="244,152 416,152 416,396 244,396"/></clipPath>
+    <clipPath id="clip-m9-a"><polygon points="464,152 636,152 636,396 464,396"/></clipPath>
+    <clipPath id="clip-m9-b"><polygon points="644,152 816,152 816,396 644,396"/></clipPath>
+    <clipPath id="clip-gloves-a"><polygon points="864,152 1036,152 1036,396 864,396"/></clipPath>
+    <clipPath id="clip-gloves-b"><polygon points="1044,152 1216,152 1216,396 1044,396"/></clipPath>
+  </defs>
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="196" height="28" rx="14" fill="#1E293B"/>
+    <text x="154" y="56" font-size="14" font-weight="bold" fill="#F59E0B" text-anchor="middle">06 · 系统实现与现实复盘</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">15 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#F59E0B"/>
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">现实彩蛋：回头看我 2022 年卖掉的三件饰品</text>
+  </g>
+
+  <g id="bill-butterfly" data-pptx-bounds="56 142 368 402">
+    <rect x="56" y="142" width="368" height="402" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <rect x="64" y="152" width="172" height="244" fill="#F4F6F8"/>
+    <image href="../images/butterfly_2022_sold.jpeg" x="64" y="24" width="272" height="591" preserveAspectRatio="xMidYMid meet" clip-path="url(#clip-butterfly-a)"/>
+    <rect x="244" y="152" width="172" height="244" fill="#F4F6F8"/>
+    <image href="../images/butterfly_now.jpeg" x="244" y="82" width="272" height="591" preserveAspectRatio="xMidYMid meet" clip-path="url(#clip-butterfly-b)"/>
+    <rect x="64" y="396" width="172" height="26" fill="#1E293B"/>
+    <rect x="244" y="396" width="172" height="26" fill="#B91C1C"/>
+    <g font-size="14" font-weight="bold" text-anchor="middle">
+      <text x="150" y="414" fill="#E2E8F0">2022.08 卖出价</text>
+      <text x="330" y="414" fill="#FFFFFF">2026.11 现价</text>
+    </g>
+    <text x="72" y="456" font-size="18" font-weight="bold" fill="#F1F5F9">蝴蝶刀 | 深红之网（久经）</text>
+    <text x="72" y="514" font-family="Consolas, Microsoft YaHei, monospace" font-size="19" fill="#94A3B8">¥4990 → <tspan fill="#F1F5F9" font-weight="bold">¥3150</tspan></text>
+    <text x="408" y="524" font-family="Consolas, Microsoft YaHei, monospace" font-size="44" font-weight="bold" fill="#F87171" text-anchor="end">-37%</text>
+  </g>
+
+  <g id="bill-m9" data-pptx-bounds="456 142 368 402">
+    <rect x="456" y="142" width="368" height="402" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <rect x="464" y="152" width="172" height="244" fill="#F4F6F8"/>
+    <image href="../images/m9_2022_sold.jpeg" x="464" y="24" width="272" height="591" preserveAspectRatio="xMidYMid meet" clip-path="url(#clip-m9-a)"/>
+    <rect x="644" y="152" width="172" height="244" fill="#F4F6F8"/>
+    <image href="../images/m9_now.jpeg" x="644" y="104" width="272" height="591" preserveAspectRatio="xMidYMid meet" clip-path="url(#clip-m9-b)"/>
+    <rect x="464" y="396" width="172" height="26" fill="#1E293B"/>
+    <rect x="644" y="396" width="172" height="26" fill="#B91C1C"/>
+    <g font-size="14" font-weight="bold" text-anchor="middle">
+      <text x="550" y="414" fill="#E2E8F0">2022.11 卖出价</text>
+      <text x="730" y="414" fill="#FFFFFF">2026.11 现价</text>
+    </g>
+    <text x="472" y="456" font-size="18" font-weight="bold" fill="#F1F5F9">M9 刺刀 | 黑色层压板（久经）</text>
+    <text x="472" y="514" font-family="Consolas, Microsoft YaHei, monospace" font-size="19" fill="#94A3B8">¥3920 → <tspan fill="#F1F5F9" font-weight="bold">¥2337.5</tspan></text>
+    <text x="808" y="524" font-family="Consolas, Microsoft YaHei, monospace" font-size="44" font-weight="bold" fill="#F87171" text-anchor="end">-40%</text>
+  </g>
+
+  <g id="bill-gloves" data-pptx-bounds="856 142 368 402">
+    <rect x="856" y="142" width="368" height="402" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <rect x="864" y="152" width="172" height="244" fill="#F4F6F8"/>
+    <image href="../images/gloves_2022_sold.jpeg" x="864" y="24" width="272" height="591" preserveAspectRatio="xMidYMid meet" clip-path="url(#clip-gloves-a)"/>
+    <rect x="1044" y="152" width="172" height="244" fill="#F4F6F8"/>
+    <image href="../images/gloves_now.jpeg" x="1044" y="82" width="272" height="591" preserveAspectRatio="xMidYMid meet" clip-path="url(#clip-gloves-b)"/>
+    <rect x="864" y="396" width="172" height="26" fill="#1E293B"/>
+    <rect x="1044" y="396" width="172" height="26" fill="#B91C1C"/>
+    <g font-size="14" font-weight="bold" text-anchor="middle">
+      <text x="950" y="414" fill="#E2E8F0">2022.04 卖出价</text>
+      <text x="1130" y="414" fill="#FFFFFF">2026.11 现价</text>
+    </g>
+    <text x="872" y="456" font-size="18" font-weight="bold" fill="#F1F5F9">专业手套 | 深红之网（久经）</text>
+    <text x="872" y="514" font-family="Consolas, Microsoft YaHei, monospace" font-size="19" fill="#94A3B8">¥2600 → <tspan fill="#F1F5F9" font-weight="bold">¥617.5</tspan></text>
+    <text x="1208" y="524" font-family="Consolas, Microsoft YaHei, monospace" font-size="44" font-weight="bold" fill="#F87171" text-anchor="end">-76%</text>
+  </g>
+
+  <g id="bill-total" data-pptx-bounds="56 560 1168 94">
+    <rect x="56" y="560" width="1168" height="94" rx="10" fill="#162032" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="82" y="596" font-size="18" fill="#CBD5E1">三件加起来从 <tspan font-family="Consolas, Microsoft YaHei, monospace" fill="#F1F5F9" font-weight="bold">¥11,510</tspan> 跌到 <tspan font-family="Consolas, Microsoft YaHei, monospace" fill="#F1F5F9" font-weight="bold">¥6,105</tspan>（缩水 <tspan fill="#F87171" font-weight="bold">47%</tspan>）——当时卖掉并不是预判了行情，纯粹只是运气好。</text>
+    <text x="82" y="632" font-size="22" fill="#F1F5F9" font-weight="bold">即便真在里面赚到过钱，<tspan fill="#F59E0B">千万别以为自己是股神，谁都可能是下一个接盘的韭菜。</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1"/>
+    <text x="56" y="694" font-size="14" fill="#94A3B8">BUFF 历史真实卖出订单与 2026 年 11 月同磨损在售最低价对比</text>
+  </g>
+</svg>

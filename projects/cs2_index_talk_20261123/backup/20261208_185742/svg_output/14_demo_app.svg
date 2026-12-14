@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="196" height="28" rx="14" fill="#1E293B"/>
+    <text x="154" y="56" font-size="14" font-weight="bold" fill="#38BDF8" text-anchor="middle">06 · 系统实现与现实复盘</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">14 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#38BDF8"/>
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">工程落地：交互式 Streamlit 预测与解释演示系统</text>
+  </g>
+
+  <g id="app-screenshot-card" data-pptx-bounds="56 142 764 510">
+    <rect x="56" y="142" width="764" height="510" rx="12" fill="#162032" stroke="#293548" stroke-width="1.5"/>
+    <rect x="56" y="142" width="764" height="32" rx="10" fill="#1E293B"/>
+    <circle cx="80" cy="158" r="5" fill="#F87171"/>
+    <circle cx="98" cy="158" r="5" fill="#F59E0B"/>
+    <circle cx="116" cy="158" r="5" fill="#34D399"/>
+    <text x="142" y="163" font-family="Consolas, Microsoft YaHei, monospace" font-size="13" fill="#94A3B8">localhost:8501 · CS2 饰品大盘指数预测 Web 应用</text>
+    <image href="../images/app_demo_dark.png" x="64" y="180" width="748" height="446" preserveAspectRatio="xMidYMid meet"/>
+    <text x="80" y="642" font-size="14" fill="#94A3B8">一行命令即可启动交互页面，完整串联数据加载、模型推理、分位数区间与在线 SHAP 可视化</text>
+  </g>
+
+  <g id="app-features" data-pptx-bounds="844 142 380 510">
+    <rect x="844" y="142" width="380" height="114" rx="10" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <use data-icon="tabler-filled/chart-candle" x="868" y="160" width="24" height="24" fill="#F59E0B"/>
+    <text x="902" y="180" font-size="18" font-weight="bold" fill="#F1F5F9">1. 多时长预测与置信区间</text>
+    <text x="868" y="210" font-size="15" fill="#CBD5E1">自由切换 1 / 7 / 30 天与任意历史基准日，<tspan x="868" dy="24">实时绘制点预测、80% 区间带与实际走势对照</tspan></text>
+
+    <rect x="844" y="272" width="380" height="114" rx="10" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <use data-icon="tabler-filled/scale" x="868" y="290" width="24" height="24" fill="#38BDF8"/>
+    <text x="902" y="310" font-size="18" font-weight="bold" fill="#F1F5F9">2. 测试集全模型历史回放</text>
+    <text x="868" y="340" font-size="15" fill="#CBD5E1">支持多选任意经典模型同屏叠加对比，<tspan x="868" dy="24">直观查看严格的样本外逐日预测表现</tspan></text>
+
+    <rect x="844" y="402" width="380" height="114" rx="10" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <use data-icon="tabler-filled/eye" x="868" y="420" width="24" height="24" fill="#34D399"/>
+    <text x="902" y="440" font-size="18" font-weight="bold" fill="#F1F5F9">3. 单样本 SHAP 实时拆解</text>
+    <text x="868" y="470" font-size="15" fill="#CBD5E1">选中任意一天即可在线计算 TreeSHAP，<tspan x="868" dy="24">展示当天是由哪几个特征推高或压低了预测</tspan></text>
+
+    <rect x="844" y="532" width="380" height="120" rx="10" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <use data-icon="tabler-filled/trophy" x="868" y="550" width="24" height="24" fill="#F59E0B"/>
+    <text x="902" y="570" font-size="18" font-weight="bold" fill="#F1F5F9">4. 一键复现的工程架构</text>
+    <text x="868" y="600" font-size="15" fill="#CBD5E1">从数据抓取、清洗对齐、滚动训练到出图与<tspan x="868" dy="24">Web 封装全流程模块化，25 分钟一键复现</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1"/>
+    <text x="56" y="694" font-size="14" fill="#94A3B8">系统界面内置风险提示：所有预测模型仅用于机器学习课程研究与展示，不构成任何饰品交易建议</text>
+  </g>
+</svg>

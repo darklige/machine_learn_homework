@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="cover" font-family="Microsoft YaHei, Arial, sans-serif">
+  <defs>
+    <linearGradient id="coverGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+  <rect id="top-accent" data-pptx-role="decoration" x="0" y="0" width="1280" height="5" fill="#F59E0B"/>
+
+  <g id="cover-badge" data-pptx-bounds="64 56 360 44">
+    <rect x="64" y="58" width="248" height="36" rx="18" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <circle cx="86" cy="76" r="5" fill="#F59E0B"/>
+    <text x="102" y="83" font-size="17" font-weight="bold" fill="#F59E0B">机器学习 · 课程期末大作业</text>
+  </g>
+
+  <g id="cover-main" data-pptx-bounds="64 136 608 360">
+    <text x="64" y="204" font-size="48" font-weight="bold" fill="#F1F5F9">基于集成学习的</text>
+    <text x="64" y="272" font-size="48" font-weight="bold" fill="#F1F5F9"><tspan fill="#F59E0B">CS2 饰品大盘</tspan>预测分析</text>
+    <rect x="64" y="308" width="88" height="5" rx="2" fill="#38BDF8"/>
+    <text x="64" y="364" font-size="22" fill="#CBD5E1">用 15 种经典机器学习算法复盘三年真实行情：<tspan x="64" dy="36" fill="#F8FAFC" font-weight="bold">短期波动模型算得准，长期涨跌终究由 V 社说了算</tspan></text>
+  </g>
+
+  <g id="cover-meta" data-pptx-bounds="64 526 608 136">
+    <rect x="64" y="534" width="584" height="114" rx="10" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <text x="88" y="576" font-size="19" fill="#F1F5F9"><tspan fill="#94A3B8">小组成员：</tspan>刘同晟（组长） · 潘旭 · 征安杰</text>
+    <text x="88" y="616" font-size="16" fill="#94A3B8">数据跨度：2023.11 – 2026.11（SteamDT / SteamCharts / 事件库）</text>
+  </g>
+
+  <g id="cover-chart-card" data-pptx-bounds="688 96 536 556">
+    <rect x="688" y="96" width="536" height="556" rx="14" fill="url(#coverGlow)" stroke="#293548" stroke-width="1.5"/>
+    <text x="720" y="142" font-size="20" font-weight="bold" fill="#F1F5F9">SteamDT 饰品大盘三年走势</text>
+    <text x="720" y="168" font-size="15" fill="#94A3B8">2023-11-24 至 2026-11-22（共 1,095 个交易日）</text>
+    <line x1="720" y1="210" x2="1194" y2="210" stroke="#26334D" stroke-width="1"/>
+    <line x1="720" y1="350" x2="1194" y2="350" stroke="#26334D" stroke-width="1"/>
+    <line x1="720" y1="490" x2="1194" y2="490" stroke="#26334D" stroke-width="1"/>
+    <path id="cover-line" d="M720.0 433.2 L727.0 418.0 L735.0 415.6 L743.0 410.1 L751.0 412.9 L759.0 392.1 L767.0 383.6 L775.0 374.4 L783.0 367.1 L791.0 363.3 L799.0 356.8 L807.0 370.0 L815.0 377.0 L823.0 382.3 L831.0 377.4 L839.0 375.3 L847.0 373.8 L855.0 380.8 L863.0 378.4 L871.0 373.7 L879.0 375.9 L887.0 368.6 L895.0 354.6 L903.0 337.1 L911.0 317.1 L919.0 313.2 L927.0 291.9 L935.0 272.0 L946.0 212.0 L952.0 312.0 L960.0 272.2 L968.0 275.8 L976.0 263.3 L984.0 284.0 L992.0 273.7 L1000.0 234.6 L1008.0 232.5 L1016.0 218.0 L1021.0 214.0 L1023.0 475.0 L1026.0 415.0 L1034.0 343.1 L1042.0 312.0 L1050.0 321.1 L1058.0 338.0 L1066.0 363.1 L1074.0 353.6 L1082.0 355.2 L1090.0 375.1 L1098.0 397.0 L1106.0 426.0 L1114.0 408.1 L1122.0 415.1 L1130.0 423.2 L1138.0 436.5 L1146.0 443.3 L1154.0 454.9 L1162.0 467.2 L1170.0 475.6 L1180.0 487.8 L1190.0 496.0" fill="none" stroke="#F59E0B" stroke-width="3.2" stroke-linejoin="round"/>
+    <line x1="1021" y1="196" x2="1021" y2="508" stroke="#F87171" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <circle cx="946" cy="212" r="6" fill="#F59E0B"/>
+    <circle cx="1190" cy="496" r="6.5" fill="#F87171"/>
+    <text x="934" y="204" font-family="Consolas, Microsoft YaHei, monospace" font-size="18" font-weight="bold" fill="#F59E0B" text-anchor="end">峰值 1747.5</text>
+    <text x="1030" y="226" font-size="15" font-weight="bold" fill="#F87171">2025.10 合刀更新</text>
+    <text x="1176" y="484" font-family="Consolas, Microsoft YaHei, monospace" font-size="18" font-weight="bold" fill="#F87171" text-anchor="end">现值 607.4</text>
+
+    <rect x="720" y="538" width="146" height="84" rx="8" fill="#1E293B"/>
+    <text x="736" y="566" font-size="14" fill="#94A3B8">样本时间跨度</text>
+    <text x="736" y="604" font-family="Consolas, Microsoft YaHei, monospace" font-size="28" font-weight="bold" fill="#38BDF8">1095 天</text>
+
+    <rect x="880" y="538" width="146" height="84" rx="8" fill="#1E293B"/>
+    <text x="896" y="566" font-size="14" fill="#94A3B8">构造特征维度</text>
+    <text x="896" y="604" font-family="Consolas, Microsoft YaHei, monospace" font-size="28" font-weight="bold" fill="#F59E0B">75 维</text>
+
+    <rect x="1040" y="538" width="154" height="84" rx="8" fill="#1E293B"/>
+    <text x="1056" y="566" font-size="14" fill="#94A3B8">对比经典模型</text>
+    <text x="1056" y="604" font-family="Consolas, Microsoft YaHei, monospace" font-size="28" font-weight="bold" fill="#34D399">15 种</text>
+  </g>
+</svg>

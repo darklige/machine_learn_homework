@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="186" height="28" rx="14" fill="#1E293B"/>
+    <text x="149" y="56" font-size="14" font-weight="bold" fill="#34D399" text-anchor="middle">04 · 实验结果与复盘</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">08 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#34D399"/>
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">预测曲线与冷静复盘：短期真有精度，长期赢在顺势</text>
+  </g>
+
+  <g id="pred-curves-panel" data-pptx-bounds="56 142 636 510">
+    <rect x="56" y="142" width="636" height="510" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <image href="../images/dark_pred_all_h.png" x="66" y="150" width="616" height="490" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <g id="gain-legend" data-pptx-bounds="716 144 508 56">
+    <text x="716" y="166" font-size="19" font-weight="bold" fill="#F1F5F9">把同一模型拉长到近两年完整周期再测一次：</text>
+    <rect x="716" y="180" width="14" height="14" rx="2" fill="#F59E0B"/>
+    <text x="738" y="193" font-size="15" fill="#CBD5E1">测试集（单边下跌期）</text>
+    <rect x="920" y="180" width="14" height="14" rx="2" fill="#38BDF8"/>
+    <text x="942" y="193" font-size="15" fill="#CBD5E1">近两年完整区间（含上涨/震荡/暴跌）</text>
+  </g>
+
+  <g id="gain-compare" data-pptx-replace-with="chart" data-pptx-bounds="716 204 508 260" data-pptx-fallback-sha256="413c5bca8b37836828118fa59ff7cba7ef758085e9d374c5e9cf408ba2cf6ec0">
+    <metadata type="application/json">{"name": "gain-compare", "x": 716, "y": 204, "width": 508, "height": 260, "type": "column", "grouping": "clustered", "plot_area": {"x": 736, "y": 220, "width": 468, "height": 205}, "gap_width": 110, "overlap": 0, "categories": ["随机森林 (1天)", "PCA+KNN (7天)", "PCA+KNN (30天)"], "series": [{"name": "测试集（单边下跌期）", "values": [16.5, 30.5, 52.7]}, {"name": "近两年完整区间", "values": [4.4, 6.2, 10.1]}], "data_labels": {"show_value": true, "position": "outside_end", "number_format": "0.0\"%\"", "font_size": 16, "bold": true, "color": "#E2E8F0"}, "axes": {"value": {"visible": false, "minimum": 0, "maximum": 62, "major_gridlines": false}, "category": {"visible": true}}, "style": {"colors": ["#F59E0B", "#38BDF8"], "text_color": "#E2E8F0", "axis_color": "#334155", "chart_area_fill": "none", "plot_area_fill": "none", "font_size": 16}}</metadata>
+    <g id="gain-compare-chartArea">
+      <line id="gain-compare-axis" x1="736" y1="425" x2="1204" y2="425" stroke="#334155" stroke-width="1"/>
+      <g font-size="16" fill="#E2E8F0" text-anchor="middle">
+        <text x="814" y="452">随机森林 (1天)</text>
+        <text x="970" y="452">PCA+KNN (7天)</text>
+        <text x="1126" y="452">PCA+KNN (30天)</text>
+      </g>
+      <!-- chart-plot-area: object=gain-compare | 736,220,1204,425 -->
+      <rect x="766" y="370.4" width="48" height="54.6" fill="#F59E0B"/>
+      <rect x="814" y="410.5" width="48" height="14.5" fill="#38BDF8"/>
+      <rect x="922" y="324.2" width="48" height="100.8" fill="#F59E0B"/>
+      <rect x="970" y="404.5" width="48" height="20.5" fill="#38BDF8"/>
+      <rect x="1078" y="250.8" width="48" height="174.2" fill="#F59E0B"/>
+      <rect x="1126" y="391.6" width="48" height="33.4" fill="#38BDF8"/>
+      <g font-family="Consolas, Microsoft YaHei, monospace" font-size="16" font-weight="bold" fill="#E2E8F0" text-anchor="middle">
+        <text x="790" y="362">16.5%</text>
+        <text x="838" y="402">4.4%</text>
+        <text x="946" y="316">30.5%</text>
+        <text x="994" y="396">6.2%</text>
+        <text x="1102" y="242">52.7%</text>
+        <text x="1150" y="383">10.1%</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="reality-summary" data-pptx-bounds="716 472 508 180">
+    <rect x="716" y="472" width="508" height="180" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <text x="740" y="506" font-size="18" font-weight="bold" fill="#F59E0B">两层关键认识（看左图秒懂右图）：</text>
+    <text x="740" y="538" font-size="15" fill="#E2E8F0">1. <tspan fill="#34D399" font-weight="bold">短期确实准</tspan>：1 天误差仅 0.50%，远小于 7/30 天，<tspan x="740" dy="25">　树与融合模型均显著跑赢基线，证明模型学到了短期规律。</tspan><tspan x="740" dy="28">2. </tspan><tspan fill="#38BDF8" font-weight="bold">长期靠顺势</tspan>：测试段指数从 918 阴跌到 607，基线天天<tspan x="740" dy="25">　高估；放到近两年全周期，真实领先幅度回归 </tspan><tspan fill="#F59E0B" font-weight="bold">4% ~ 10%</tspan>。</text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1"/>
+    <text x="56" y="694" font-size="14" fill="#94A3B8">结论：大盘平时接近随机游走，模型具备小而稳的短期优势，而中长期大幅超额表现主要来自对持续趋势的捕捉</text>
+  </g>
+</svg>

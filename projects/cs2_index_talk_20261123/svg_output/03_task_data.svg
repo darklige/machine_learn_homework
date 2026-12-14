@@ -1,86 +1,76 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
-  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#12161C"/>
-  <g id="hud-frame" data-pptx-role="decoration" data-pptx-bounds="20 20 1240 680" stroke="#F5A623" stroke-opacity="0.6" stroke-width="2">
-    <line x1="24" y1="24" x2="60" y2="24"/><line x1="24" y1="24" x2="24" y2="60"/>
-    <line x1="1220" y1="24" x2="1256" y2="24"/><line x1="1256" y1="24" x2="1256" y2="60"/>
-    <line x1="24" y1="696" x2="60" y2="696"/><line x1="24" y1="660" x2="24" y2="696"/>
-    <line x1="1220" y1="696" x2="1256" y2="696"/><line x1="1256" y1="660" x2="1256" y2="696"/>
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="186" height="28" rx="14" fill="#1E293B"/>
+    <text x="149" y="56" font-size="14" font-weight="bold" fill="#38BDF8" text-anchor="middle">02 · 数据与特征工程</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">03 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#38BDF8"/>
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">多源数据采集、三大任务与防泄漏时序验证</text>
   </g>
-  <g id="header" data-pptx-bounds="56 36 1168 100">
-    <g font-family="Consolas, Microsoft YaHei, monospace" font-size="20">
-      <text x="56" y="62" fill="#F5A623" font-weight="bold">ROUND 03 · 开局：认识对手</text>
-      <text x="1224" y="62" fill="#8B98A9" text-anchor="end">03 / 17</text>
-    </g>
-    <text x="56" y="116" font-size="44" font-weight="bold" fill="#E6EDF3">三个任务，一条时间线</text>
+
+  <g id="task-1" data-pptx-bounds="56 140 372 138">
+    <rect x="56" y="140" width="372" height="138" rx="10" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <rect x="56" y="140" width="6" height="138" rx="3" fill="#F59E0B"/>
+    <use data-icon="tabler-filled/chart-dots" x="80" y="158" width="26" height="26" fill="#F59E0B"/>
+    <text x="116" y="180" font-size="22" font-weight="bold" fill="#F1F5F9">任务一：价格回归预测</text>
+    <text x="80" y="218" font-size="17" fill="#CBD5E1">预测未来 h = 1 / 7 / 30 天的对数收益率，<tspan x="80" dy="28">换算回具体大盘点位并给出 80% 区间</tspan></text>
   </g>
-  <g id="task-regression" data-pptx-bounds="56 148 376 170">
-    <rect x="56" y="148" width="376" height="170" rx="4" fill="#1C232D" stroke="#2D3742" stroke-width="1"/>
-    <rect x="56" y="148" width="4" height="170" fill="#F5A623"/>
-    <use data-icon="tabler-filled/chart-dots" x="80" y="170" width="36" height="36" fill="#F5A623"/>
-    <text x="128" y="198" font-size="28" font-weight="bold" fill="#E6EDF3">回归</text>
-    <text x="80" y="246" font-size="20" fill="#E6EDF3">预测 h = 1 / 7 / 30 天后的<tspan x="80" dy="30">对数收益率，再换算回价格</tspan></text>
+
+  <g id="task-2" data-pptx-bounds="454 140 372 138">
+    <rect x="454" y="140" width="372" height="138" rx="10" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <rect x="454" y="140" width="6" height="138" rx="3" fill="#38BDF8"/>
+    <use data-icon="tabler-filled/scale" x="478" y="158" width="26" height="26" fill="#38BDF8"/>
+    <text x="514" y="180" font-size="22" font-weight="bold" fill="#F1F5F9">任务二：走势方向三分类</text>
+    <text x="478" y="218" font-size="17" fill="#CBD5E1">按训练段分位数划分涨 / 平 / 跌，<tspan x="478" dy="28">检验模型对未来涨跌方向的判断力</tspan></text>
   </g>
-  <g id="task-classification" data-pptx-bounds="452 148 376 170">
-    <rect x="452" y="148" width="376" height="170" rx="4" fill="#1C232D" stroke="#2D3742" stroke-width="1"/>
-    <rect x="452" y="148" width="4" height="170" fill="#4CC2FF"/>
-    <use data-icon="tabler-filled/scale" x="476" y="170" width="36" height="36" fill="#4CC2FF"/>
-    <text x="524" y="198" font-size="28" font-weight="bold" fill="#E6EDF3">分类</text>
-    <text x="476" y="246" font-size="20" fill="#E6EDF3">判断未来 h 天的方向<tspan x="476" dy="30">跌 / 平 / 涨 三分类</tspan></text>
+
+  <g id="task-3" data-pptx-bounds="852 140 372 138">
+    <rect x="852" y="140" width="372" height="138" rx="10" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <rect x="852" y="140" width="6" height="138" rx="3" fill="#34D399"/>
+    <use data-icon="tabler-filled/eye" x="876" y="158" width="26" height="26" fill="#34D399"/>
+    <text x="912" y="180" font-size="22" font-weight="bold" fill="#F1F5F9">任务三：驱动因素解释</text>
+    <text x="876" y="218" font-size="17" fill="#CBD5E1">通过 SHAP 归因、特征消融与事件冲击<tspan x="876" dy="28">拆解真正决定饰品涨跌的核心变量</tspan></text>
   </g>
-  <g id="task-explain" data-pptx-bounds="848 148 376 170">
-    <rect x="848" y="148" width="376" height="170" rx="4" fill="#1C232D" stroke="#2D3742" stroke-width="1"/>
-    <rect x="848" y="148" width="4" height="170" fill="#3FB950"/>
-    <use data-icon="tabler-filled/eye" x="872" y="170" width="36" height="36" fill="#3FB950"/>
-    <text x="920" y="198" font-size="28" font-weight="bold" fill="#E6EDF3">解释</text>
-    <text x="872" y="246" font-size="20" fill="#E6EDF3">SHAP、消融实验、事件窗口<tspan x="872" dy="30">找出影响指数的因素</tspan></text>
+
+  <g id="data-sources" data-pptx-bounds="56 296 1168 136">
+    <rect x="56" y="296" width="1168" height="136" rx="10" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <use data-icon="tabler-filled/database" x="80" y="316" width="24" height="24" fill="#38BDF8"/>
+    <text x="114" y="336" font-size="20" font-weight="bold" fill="#F1F5F9">自建多源日频数据集（6 大渠道采集清洗，统一对齐北京时间自然日）</text>
+
+    <rect x="80" y="356" width="348" height="56" rx="8" fill="#1E293B"/>
+    <text x="98" y="381" font-size="16" font-weight="bold" fill="#F59E0B">行情与量能（SteamDT）</text>
+    <text x="98" y="403" font-size="14" fill="#94A3B8">1095 天日收盘 + 2.6 万小时点 + 全网成交额/笔数</text>
+
+    <rect x="444" y="356" width="368" height="56" rx="8" fill="#1E293B"/>
+    <text x="462" y="381" font-size="16" font-weight="bold" fill="#38BDF8">玩家与竞品热度（SteamCharts）</text>
+    <text x="462" y="403" font-size="14" fill="#94A3B8">CS2 在线峰值 + 三角洲/漫威争锋/PUBG 等 7 款竞品</text>
+
+    <rect x="828" y="356" width="372" height="56" rx="8" fill="#1E293B"/>
+    <text x="846" y="381" font-size="16" font-weight="bold" fill="#34D399">外部宏观与游戏事件表</text>
+    <text x="846" y="403" font-size="14" fill="#94A3B8">汇率、BTC/黄金对照 + Major/新箱子/特卖/合刀更新</text>
   </g>
-  <g id="data-sources" data-pptx-bounds="56 340 1168 104">
-    <use data-icon="tabler-filled/database" x="56" y="348" width="28" height="28" fill="#8B98A9"/>
-    <text x="94" y="372" font-size="20" fill="#8B98A9">数据源</text>
-    <g font-size="20" fill="#E6EDF3">
-      <rect x="180" y="346" width="250" height="36" rx="4" fill="none" stroke="#2D3742" stroke-width="1"/>
-      <text x="305" y="371" text-anchor="middle">SteamDT 大盘（日+小时）</text>
-      <rect x="442" y="346" width="190" height="36" rx="4" fill="none" stroke="#2D3742" stroke-width="1"/>
-      <text x="537" y="371" text-anchor="middle">成交额 / 成交笔数</text>
-      <rect x="644" y="346" width="150" height="36" rx="4" fill="none" stroke="#2D3742" stroke-width="1"/>
-      <text x="719" y="371" text-anchor="middle">CS2 在线人数</text>
-      <rect x="806" y="346" width="230" height="36" rx="4" fill="none" stroke="#2D3742" stroke-width="1"/>
-      <text x="921" y="371" text-anchor="middle">SteamCharts 7 款竞品</text>
-      <rect x="1048" y="346" width="176" height="36" rx="4" fill="none" stroke="#2D3742" stroke-width="1"/>
-      <text x="1136" y="371" text-anchor="middle">USD / CNY 汇率</text>
-      <rect x="180" y="396" width="1044" height="36" rx="4" fill="none" stroke="#2D3742" stroke-width="1"/>
-      <text x="198" y="421">事件表：Major · 新箱子 · Steam 特卖 · 节假日 · 2025-10-22 汰换规则更新</text>
-    </g>
+
+  <g id="timeline-split" data-pptx-bounds="56 450 1168 202">
+    <rect x="56" y="450" width="1168" height="202" rx="10" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <text x="80" y="486" font-size="20" font-weight="bold" fill="#F1F5F9">严格按时间先后切分（70% / 15% / 15%，绝不随机打乱）</text>
+
+    <rect x="80" y="506" width="736" height="54" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="104" y="540" font-size="18" font-weight="bold" fill="#F1F5F9">训练集：724 天（2024-01-23 ~ 2026-01-15）</text>
+
+    <rect x="824" y="506" width="182" height="54" rx="6" fill="#16324F" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="915" y="538" font-size="17" font-weight="bold" fill="#38BDF8" text-anchor="middle">验证集 155 天</text>
+
+    <rect x="1014" y="506" width="186" height="54" rx="6" fill="#3B2A14" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="1107" y="538" font-size="17" font-weight="bold" fill="#F59E0B" text-anchor="middle">测试集 156 天</text>
+
+    <use data-icon="tabler-filled/shield-check" x="80" y="584" width="24" height="24" fill="#34D399"/>
+    <text x="114" y="604" font-size="17" fill="#E2E8F0"><tspan font-weight="bold" fill="#34D399">防未来信息泄漏机制</tspan>：扩展窗口每 30 天重训一次，训练截止日与预测日之间留出 h 天隔离带；</text>
+    <text x="114" y="632" font-size="16" fill="#94A3B8">所有调参、选最优模型与融合权重仅看验证集（~2026-06-19），测试集（~2026-11-22）留到最后只评估一次</text>
   </g>
-<g id="split-train" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="56 498 818 56" data-pptx-av-adj="val 30000" fill="#1C232D" stroke="#8B98A9" stroke-width="1">
-<path d="M 56 498 L 857.2 498 L 874 526 L 857.2 554 L 56 554 Z"/>
-</g>
-<g id="split-val" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="866 498 184 56" data-pptx-av-adj="val 30000" fill="#4CC2FF" stroke="#4CC2FF" fill-opacity="0.25" stroke-width="1">
-<path d="M 866 498 L 1033.2 498 L 1050 526 L 1033.2 554 L 866 554 Z"/>
-</g>
-<g id="split-test" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="1042 498 182 56" data-pptx-av-adj="val 30000" fill="#F5A623" stroke="#F5A623" fill-opacity="0.25" stroke-width="1">
-<path d="M 1042 498 L 1207.2 498 L 1224 526 L 1207.2 554 L 1042 554 Z"/>
-</g>
-  <g id="split-timeline" data-pptx-bounds="56 456 1168 140">
-    <text x="56" y="482" font-size="20" fill="#8B98A9">按时间顺序划分，不打乱</text>
-    <text x="1224" y="482" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#8B98A9" text-anchor="end">截至 2026-11-22</text>
-    <g font-size="20" font-weight="bold">
-      <text x="76" y="533" fill="#E6EDF3">训练 724 天：拟合</text>
-      <text x="952" y="533" fill="#4CC2FF" text-anchor="middle">验证 155 天</text>
-      <text x="1128" y="533" fill="#F5A623" text-anchor="middle">测试 156 天</text>
-    </g>
-    <g font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#8B98A9">
-      <text x="56" y="580">2024-01-23</text>
-      <text x="866" y="580">2026-01-16</text>
-      <text x="1042" y="580">2026-06-20</text>
-    </g>
-  </g>
-  <g id="split-rule" data-pptx-bounds="56 604 1168 56">
-    <use data-icon="tabler-filled/shield-check" x="56" y="614" width="32" height="32" fill="#3FB950"/>
-    <text x="100" y="638" font-size="20" fill="#E6EDF3">扩展窗口滚动前向验证：每 30 天重训，训练与预测之间留 h 天间隔防标签泄漏；<tspan fill="#F5A623" font-weight="bold">测试集只在最后看一次</tspan></text>
-  </g>
-  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 664 1168 42">
-    <line x1="56" y1="672" x2="1224" y2="672" stroke="#2D3742" stroke-width="1"/>
-    <text x="56" y="696" font-size="16" fill="#8B98A9">验证段用于选超参数、选模型、定融合权重和校准区间；前 60 天仅用于滚动特征预热，建模样本 1035 天</text>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1"/>
+    <text x="56" y="694" font-size="14" fill="#94A3B8">建模有效样本共 1,035 天（最前 60 天仅用于预热计算 60 日均线、回撤与波动率等滚动特征）</text>
   </g>
 </svg>

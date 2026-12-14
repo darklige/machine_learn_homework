@@ -4,83 +4,83 @@
   "target": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123",
   "source_fingerprint": {
     "algorithm": "sha256",
-    "digest": "6a8bda8b3ee44601bc8adcf36af6ffe906af9ca93465afc6751a06896ababe00",
+    "digest": "346b8c0e7901827bc65b9c2ab554790d52890420df0b6b8f975f40a3f1bad602",
     "file_count": 17,
     "files": [
       {
         "file": "01_cover.svg",
-        "sha256": "044e02430531a64ab0e54b8feef2fd3c04de380f9a3bd32591bc991a5b222e22"
+        "sha256": "e3e9a3b5dc921e4104670f127532c927d9b28060a241efc77bc5c56bf1666f4b"
       },
       {
-        "file": "02_index.svg",
-        "sha256": "6f1c35992da33431f8588766dc0684537bdf3d330a7773b7acc6c4f59ffbe96a"
+        "file": "02_background.svg",
+        "sha256": "b594de7f57c743a12a8a8d90f4b28c82c91d6e4861af9f688c6240c9baf7cc59"
       },
       {
         "file": "03_task_data.svg",
-        "sha256": "6175c191aa130cc88d5e524ed316a9e42357db72cfec20125e30e5b4a7703e0d"
+        "sha256": "47f6eb8748fcfd23d64529ed574e6ca105419d253ef1fd30a6c0f14849a21e33"
       },
       {
         "file": "04_features.svg",
-        "sha256": "6581956683c8027589db30759520b46e542b95bb896de98beec401b0d37170d1"
+        "sha256": "e225f91d1ea9cfad68551f3ca59bf1a80d8cdc29f921dd6b203d6468669ad5c3"
       },
       {
-        "file": "05_models.svg",
-        "sha256": "b3a21ca7753b65cc19d423fbd421ae5cfb68c0df5f847bad81b8092ae718665b"
+        "file": "05_algo_classic.svg",
+        "sha256": "363c856d806e3882bac8959ee5748f77d97415811184bcbe8766aeddbee4f969"
       },
       {
-        "file": "06_leaderboard.svg",
-        "sha256": "619d0cebd0ea74b1cf6a8a0d761284d4aa84a0446592c07baad8af04b38d1a35"
+        "file": "06_algo_ensemble.svg",
+        "sha256": "791572f0cd86e4ba43508c46e60f8a982fcd5ab379ffae6d1f0ee6998d0b9b9d"
       },
       {
-        "file": "07_reality_check.svg",
-        "sha256": "752ebce0d312ffb200397163934daa492f756dbc481847c652b187a27172ff27"
+        "file": "07_leaderboard.svg",
+        "sha256": "2d22bfcf99d6304c5adee4d7df97e235274271a957c2975b2800501ab4a9bee5"
       },
       {
-        "file": "08_horizon.svg",
-        "sha256": "b990be3c44462fb461f7855703b11cc23787ead67fd788c9f489816e7d74450e"
+        "file": "08_horizon_reality.svg",
+        "sha256": "f47a650757693b14289142d52395d8085586fef4d86ff8196422d4310599461d"
       },
       {
         "file": "09_classification.svg",
-        "sha256": "fd1e405868a45e61e339a64f44c59b13cb7f8cc0ae27c5e5c1749b7a383afa0a"
+        "sha256": "7a765fb3aa500242d8944d10a9a2d307a64f0ffec76cb478951dc1471a6b95f0"
       },
       {
         "file": "10_shap.svg",
-        "sha256": "b3fa93e5a76af6fafa1b4244b96c14d86d6512fc56b445b20333761d5413f8b9"
+        "sha256": "461b73a520b28834fe11f999c9abac07b2ec1d0f0b1da71d7eaaef3ccbb97226"
       },
       {
         "file": "11_btc_gold.svg",
-        "sha256": "fe948d699745f0c1e0739ac3da7cb2f69d7a3f86deb7c0998fa610a42f7e3000"
+        "sha256": "819ee204837b8cf52d3ec22ae851e262c93945ff63dd53798e33ca84787e536f"
       },
       {
         "file": "12_valve_shock.svg",
-        "sha256": "618656cd32b2a581130614bf12be8dd13a5875afb4e5d5d7208a80b707eb2c57"
+        "sha256": "220bb2b8949fead7413c87865fe1271bb14caf169b370989c8ea49b976672083"
       },
       {
         "file": "13_backtest.svg",
-        "sha256": "face71cf9337ab753a5e007882ac4f68d7ef5efcd939b5d78acfe318d7799b08"
+        "sha256": "11496e0a74889fbe564caf43b9d8d9ec3074fe11dfab1e36e83c2623b87fea98"
       },
       {
-        "file": "14_acceptance.svg",
-        "sha256": "3a67ad9d4ff84609baddf67fc13303a312cc0ceaf74c88156116e6517552854f"
+        "file": "14_demo_app.svg",
+        "sha256": "193156ed369a7cd691581223974dfa3fb54c4702bb603d88dfd021b25300f2ac"
       },
       {
         "file": "15_my_bill.svg",
-        "sha256": "e96a9cdf273dcb9204fa3a1666fd90f839636aae46c336c7eeea302af6f0a97f"
+        "sha256": "27904c4cb2e901bc55bd68141afa7ffdd78ddec359a215203ceba99240f91f5a"
       },
       {
         "file": "16_huanledou.svg",
-        "sha256": "b1d05cdb80ca68acf6e2898b6cddabcac41cb62fcad3b12fee58177c1b931edc"
+        "sha256": "30c01ffcfb8ed58fc117a1343157fa12bb3d0ebbe5c9dd9347a4f212d30997ed"
       },
       {
         "file": "17_ending.svg",
-        "sha256": "2041f42dade36aecbfb6f45541441fbd432e887d807aa083132667d5190a78b9"
+        "sha256": "64e73bd3ba367b62b33273c7991fb8e7f0e425f828376210b32406de2f72b991"
       }
     ]
   },
   "summary": {
     "total": 17,
-    "passed": 13,
-    "warnings": 4,
+    "passed": 17,
+    "warnings": 0,
     "errors": 0
   },
   "issue_types": {},
@@ -90,25 +90,8 @@
       "issues": []
     },
     "introduced": {
-      "count": 4,
-      "issues": [
-        {
-          "file": "01_cover.svg",
-          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): g[26]:text-anchor None -> 'end'; text[27]:text-anchor 'end' -> None; text[28]:text-anchor 'end' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
-        },
-        {
-          "file": "10_shap.svg",
-          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): group-importance:font-size None -> '20'; text[23]:font-size '20' -> None; g[24]:font-size '20' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
-        },
-        {
-          "file": "16_huanledou.svg",
-          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): reply:fill None -> '#E6EDF3'; reply:font-size None -> '28'; text[35]:fill '#E6EDF3' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
-        },
-        {
-          "file": "17_ending.svg",
-          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): hero-slogan:font-size None -> '120'; hero-slogan:font-weight None -> 'bold'; text[36]:font-size '120' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
-        }
-      ]
+      "count": 0,
+      "issues": []
     },
     "inherited": {
       "count": 0,
@@ -124,55 +107,129 @@
   },
   "drift": {
     "colors": {
+      "#16324F": [
+        "03_task_data.svg",
+        "06_algo_ensemble.svg"
+      ],
+      "#26334D": [
+        "01_cover.svg",
+        "02_background.svg"
+      ],
+      "#2A1820": [
+        "12_valve_shock.svg"
+      ],
+      "#334155": [
+        "01_cover.svg",
+        "04_features.svg",
+        "08_horizon_reality.svg",
+        "09_classification.svg",
+        "10_shap.svg",
+        "11_btc_gold.svg",
+        "16_huanledou.svg",
+        "17_ending.svg"
+      ],
+      "#3B2A14": [
+        "03_task_data.svg",
+        "06_algo_ensemble.svg"
+      ],
+      "#475569": [
+        "02_background.svg",
+        "03_task_data.svg"
+      ],
+      "#64748B": [
+        "04_features.svg",
+        "10_shap.svg"
+      ],
+      "#B91C1C": [
+        "15_my_bill.svg"
+      ],
+      "#CBD5E1": [
+        "01_cover.svg",
+        "03_task_data.svg",
+        "04_features.svg",
+        "05_algo_classic.svg",
+        "06_algo_ensemble.svg",
+        "08_horizon_reality.svg",
+        "09_classification.svg",
+        "10_shap.svg",
+        "11_btc_gold.svg",
+        "12_valve_shock.svg",
+        "13_backtest.svg",
+        "14_demo_app.svg",
+        "15_my_bill.svg",
+        "16_huanledou.svg",
+        "17_ending.svg"
+      ],
+      "#E2E8F0": [
+        "02_background.svg",
+        "03_task_data.svg",
+        "04_features.svg",
+        "05_algo_classic.svg",
+        "06_algo_ensemble.svg",
+        "07_leaderboard.svg",
+        "08_horizon_reality.svg",
+        "09_classification.svg",
+        "10_shap.svg",
+        "11_btc_gold.svg",
+        "12_valve_shock.svg",
+        "15_my_bill.svg"
+      ],
+      "#F4F6F8": [
+        "15_my_bill.svg"
+      ],
       "#FFFFFF": [
         "15_my_bill.svg"
       ]
     },
     "fonts": {},
-    "sizes": {}
+    "sizes": {
+      "68": [
+        "11_btc_gold.svg"
+      ],
+      "76": [
+        "09_classification.svg"
+      ]
+    }
   },
   "carrier_receipt": {
     "scope": "informational-not-a-quota",
     "pages": 17,
     "totals": {
-      "text_elements": 360,
+      "text_elements": 329,
       "image_placements": 14,
-      "icons": 21,
-      "svg_geometry_elements": 295,
-      "preset_shapes": 4,
-      "page_frame_elements": 137,
-      "marker_uses": 1,
-      "inline_emphasis_runs": 34,
-      "gradient_uses": 0,
+      "icons": 22,
+      "svg_geometry_elements": 222,
+      "preset_shapes": 0,
+      "page_frame_elements": 3,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 64,
+      "gradient_uses": 1,
       "filter_uses": 0,
       "text_effects": 0
     },
     "pages_with": {
-      "images": 7,
-      "icons": 9,
-      "presets": 2,
+      "images": 8,
+      "icons": 11,
+      "presets": 0,
       "charts": 3,
       "tables": 1,
       "formulas": 0,
-      "inline_emphasis_runs": 16,
-      "gradient_uses": 0,
+      "inline_emphasis_runs": 14,
+      "gradient_uses": 1,
       "filter_uses": 0,
       "text_effects": 0
     },
-    "relationship_pages": 11,
+    "relationship_pages": 7,
     "geometry_elements": {
-      "circle": 5,
+      "circle": 10,
       "ellipse": 0,
-      "line": 182,
+      "line": 35,
       "path": 3,
       "polygon": 0,
       "polyline": 0,
-      "rect": 105
+      "rect": 174
     },
-    "preset_names": {
-      "homePlate": 3,
-      "wedgeRoundRectCallout": 1
-    },
+    "preset_names": {},
     "native_objects": {
       "chart": 3,
       "formula_block": 0,
@@ -181,8 +238,8 @@
       "table": 1
     },
     "image_page_max_frame_share_range": [
-      0.16,
-      0.319
+      0.1548,
+      0.3752
     ]
   },
   "project_issues": {
@@ -198,13 +255,11 @@
       "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/01_cover.svg",
       "exists": true,
       "errors": [],
-      "warnings": [
-        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): g[26]:text-anchor None -> 'end'; text[27]:text-anchor 'end' -> None; text[28]:text-anchor 'end' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
-      ],
+      "warnings": [],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 9,
+          "text_elements": 17,
           "images": {
             "placements": 0,
             "files": [],
@@ -212,24 +267,24 @@
           },
           "icons": 0,
           "effects": {
-            "inline_emphasis_runs": 1,
-            "gradient_uses": 0,
+            "inline_emphasis_runs": 2,
+            "gradient_uses": 1,
             "filter_uses": 0,
             "text_effects": 0
           },
           "geometry": {
             "svg_elements": {
-              "rect": 2,
-              "circle": 2,
+              "rect": 9,
+              "circle": 3,
               "ellipse": 0,
-              "line": 11,
+              "line": 4,
               "polyline": 0,
               "polygon": 0,
               "path": 1
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 8,
+            "page_frame_elements": 1,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -248,47 +303,54 @@
           "Consolas, Microsoft YaHei, monospace",
           "Microsoft YaHei, Arial, sans-serif"
         ],
-        "text_elements": 9,
-        "tspan_elements": 1
+        "text_elements": 17,
+        "tspan_elements": 3,
+        "contextual_values": {
+          "colors": [
+            "#26334D",
+            "#334155",
+            "#CBD5E1"
+          ]
+        }
       },
       "passed": true,
-      "source_sha256": "044e02430531a64ab0e54b8feef2fd3c04de380f9a3bd32591bc991a5b222e22"
+      "source_sha256": "e3e9a3b5dc921e4104670f127532c927d9b28060a241efc77bc5c56bf1666f4b"
     },
     {
-      "file": "02_index.svg",
-      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/02_index.svg",
+      "file": "02_background.svg",
+      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/02_background.svg",
       "exists": true,
       "errors": [],
       "warnings": [],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 25,
+          "text_elements": 23,
           "images": {
             "placements": 0,
             "files": [],
             "max_frame_share": 0.0
           },
-          "icons": 0,
+          "icons": 1,
           "effects": {
-            "inline_emphasis_runs": 1,
+            "inline_emphasis_runs": 4,
             "gradient_uses": 0,
             "filter_uses": 0,
             "text_effects": 0
           },
           "geometry": {
             "svg_elements": {
-              "rect": 1,
+              "rect": 6,
               "circle": 2,
               "ellipse": 0,
-              "line": 16,
+              "line": 7,
               "polyline": 0,
               "polygon": 0,
               "path": 1
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 8,
+            "page_frame_elements": 0,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -307,11 +369,18 @@
           "Consolas, Microsoft YaHei, monospace",
           "Microsoft YaHei, Arial, sans-serif"
         ],
-        "text_elements": 25,
-        "tspan_elements": 1
+        "text_elements": 23,
+        "tspan_elements": 14,
+        "contextual_values": {
+          "colors": [
+            "#26334D",
+            "#475569",
+            "#E2E8F0"
+          ]
+        }
       },
       "passed": true,
-      "source_sha256": "6f1c35992da33431f8588766dc0684537bdf3d330a7773b7acc6c4f59ffbe96a"
+      "source_sha256": "b594de7f57c743a12a8a8d90f4b28c82c91d6e4861af9f688c6240c9baf7cc59"
     },
     {
       "file": "03_task_data.svg",
@@ -322,7 +391,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 26,
+          "text_elements": 23,
           "images": {
             "placements": 0,
             "files": [],
@@ -337,19 +406,17 @@
           },
           "geometry": {
             "svg_elements": {
-              "rect": 13,
+              "rect": 17,
               "circle": 0,
               "ellipse": 0,
-              "line": 9,
+              "line": 1,
               "polyline": 0,
               "polygon": 0,
               "path": 0
             },
-            "preset_shapes": 3,
-            "preset_names": {
-              "homePlate": 3
-            },
-            "page_frame_elements": 8,
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -358,6 +425,74 @@
           },
           "native_objects": {
             "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas, Microsoft YaHei, monospace",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 23,
+        "tspan_elements": 4,
+        "contextual_values": {
+          "colors": [
+            "#16324F",
+            "#3B2A14",
+            "#475569",
+            "#CBD5E1",
+            "#E2E8F0"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "47f6eb8748fcfd23d64529ed574e6ca105419d253ef1fd30a6c0f14849a21e33"
+    },
+    {
+      "file": "04_features.svg",
+      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/04_features.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 26,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 3,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 15,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 1,
             "table": 0,
             "formula_block": 0,
             "formula_inline": 0,
@@ -369,21 +504,29 @@
           "Microsoft YaHei, Arial, sans-serif"
         ],
         "text_elements": 26,
-        "tspan_elements": 4
+        "tspan_elements": 8,
+        "contextual_values": {
+          "colors": [
+            "#334155",
+            "#64748B",
+            "#CBD5E1",
+            "#E2E8F0"
+          ]
+        }
       },
       "passed": true,
-      "source_sha256": "6175c191aa130cc88d5e524ed316a9e42357db72cfec20125e30e5b4a7703e0d"
+      "source_sha256": "e225f91d1ea9cfad68551f3ca59bf1a80d8cdc29f921dd6b203d6468669ad5c3"
     },
     {
-      "file": "04_features.svg",
-      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/04_features.svg",
+      "file": "05_algo_classic.svg",
+      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/05_algo_classic.svg",
       "exists": true,
       "errors": [],
       "warnings": [],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 28,
+          "text_elements": 12,
           "images": {
             "placements": 0,
             "files": [],
@@ -391,24 +534,24 @@
           },
           "icons": 1,
           "effects": {
-            "inline_emphasis_runs": 2,
+            "inline_emphasis_runs": 17,
             "gradient_uses": 0,
             "filter_uses": 0,
             "text_effects": 0
           },
           "geometry": {
             "svg_elements": {
-              "rect": 10,
+              "rect": 9,
               "circle": 0,
               "ellipse": 0,
-              "line": 11,
+              "line": 1,
               "polyline": 0,
               "polygon": 0,
               "path": 0
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 8,
+            "page_frame_elements": 0,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -416,7 +559,7 @@
             }
           },
           "native_objects": {
-            "chart": 1,
+            "chart": 0,
             "table": 0,
             "formula_block": 0,
             "formula_inline": 0,
@@ -427,22 +570,28 @@
           "Consolas, Microsoft YaHei, monospace",
           "Microsoft YaHei, Arial, sans-serif"
         ],
-        "text_elements": 28,
-        "tspan_elements": 5
+        "text_elements": 12,
+        "tspan_elements": 32,
+        "contextual_values": {
+          "colors": [
+            "#CBD5E1",
+            "#E2E8F0"
+          ]
+        }
       },
       "passed": true,
-      "source_sha256": "6581956683c8027589db30759520b46e542b95bb896de98beec401b0d37170d1"
+      "source_sha256": "363c856d806e3882bac8959ee5748f77d97415811184bcbe8766aeddbee4f969"
     },
     {
-      "file": "05_models.svg",
-      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/05_models.svg",
+      "file": "06_algo_ensemble.svg",
+      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/06_algo_ensemble.svg",
       "exists": true,
       "errors": [],
       "warnings": [],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 35,
+          "text_elements": 14,
           "images": {
             "placements": 0,
             "files": [],
@@ -450,7 +599,7 @@
           },
           "icons": 1,
           "effects": {
-            "inline_emphasis_runs": 2,
+            "inline_emphasis_runs": 10,
             "gradient_uses": 0,
             "filter_uses": 0,
             "text_effects": 0
@@ -460,440 +609,14 @@
               "rect": 8,
               "circle": 0,
               "ellipse": 0,
-              "line": 10,
+              "line": 1,
               "polyline": 0,
               "polygon": 0,
               "path": 0
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 9,
-            "marker_uses": {
-              "start": 0,
-              "mid": 0,
-              "end": 1
-            }
-          },
-          "native_objects": {
-            "chart": 0,
-            "table": 0,
-            "formula_block": 0,
-            "formula_inline": 0,
-            "other": 0
-          }
-        },
-        "fonts": [
-          "Consolas, Microsoft YaHei, monospace",
-          "Microsoft YaHei, Arial, sans-serif"
-        ],
-        "text_elements": 35,
-        "tspan_elements": 2
-      },
-      "passed": true,
-      "source_sha256": "b3a21ca7753b65cc19d423fbd421ae5cfb68c0df5f847bad81b8092ae718665b"
-    },
-    {
-      "file": "06_leaderboard.svg",
-      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/06_leaderboard.svg",
-      "exists": true,
-      "errors": [],
-      "warnings": [],
-      "info": {
-        "viewbox": "0 0 1280 720",
-        "carrier_receipt": {
-          "text_elements": 15,
-          "images": {
-            "placements": 1,
-            "files": [
-              "fig_leaderboard_mape.png"
-            ],
-            "max_frame_share": 0.319
-          },
-          "icons": 1,
-          "effects": {
-            "inline_emphasis_runs": 1,
-            "gradient_uses": 0,
-            "filter_uses": 0,
-            "text_effects": 0
-          },
-          "geometry": {
-            "svg_elements": {
-              "rect": 6,
-              "circle": 0,
-              "ellipse": 0,
-              "line": 9,
-              "polyline": 0,
-              "polygon": 0,
-              "path": 0
-            },
-            "preset_shapes": 0,
-            "preset_names": {},
-            "page_frame_elements": 8,
-            "marker_uses": {
-              "start": 0,
-              "mid": 0,
-              "end": 0
-            }
-          },
-          "native_objects": {
-            "chart": 0,
-            "table": 0,
-            "formula_block": 0,
-            "formula_inline": 0,
-            "other": 0
-          }
-        },
-        "fonts": [
-          "Consolas, Microsoft YaHei, monospace",
-          "Microsoft YaHei, Arial, sans-serif"
-        ],
-        "text_elements": 15,
-        "tspan_elements": 1
-      },
-      "passed": true,
-      "source_sha256": "619d0cebd0ea74b1cf6a8a0d761284d4aa84a0446592c07baad8af04b38d1a35"
-    },
-    {
-      "file": "07_reality_check.svg",
-      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/07_reality_check.svg",
-      "exists": true,
-      "errors": [],
-      "warnings": [],
-      "info": {
-        "viewbox": "0 0 1280 720",
-        "carrier_receipt": {
-          "text_elements": 22,
-          "images": {
-            "placements": 0,
-            "files": [],
-            "max_frame_share": 0.0
-          },
-          "icons": 0,
-          "effects": {
-            "inline_emphasis_runs": 1,
-            "gradient_uses": 0,
-            "filter_uses": 0,
-            "text_effects": 0
-          },
-          "geometry": {
-            "svg_elements": {
-              "rect": 9,
-              "circle": 0,
-              "ellipse": 0,
-              "line": 11,
-              "polyline": 0,
-              "polygon": 0,
-              "path": 0
-            },
-            "preset_shapes": 0,
-            "preset_names": {},
-            "page_frame_elements": 8,
-            "marker_uses": {
-              "start": 0,
-              "mid": 0,
-              "end": 0
-            }
-          },
-          "native_objects": {
-            "chart": 1,
-            "table": 0,
-            "formula_block": 0,
-            "formula_inline": 0,
-            "other": 0
-          }
-        },
-        "fonts": [
-          "Consolas, Microsoft YaHei, monospace",
-          "Microsoft YaHei, Arial, sans-serif"
-        ],
-        "text_elements": 22,
-        "tspan_elements": 2
-      },
-      "passed": true,
-      "source_sha256": "752ebce0d312ffb200397163934daa492f756dbc481847c652b187a27172ff27"
-    },
-    {
-      "file": "08_horizon.svg",
-      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/08_horizon.svg",
-      "exists": true,
-      "errors": [],
-      "warnings": [],
-      "info": {
-        "viewbox": "0 0 1280 720",
-        "carrier_receipt": {
-          "text_elements": 16,
-          "images": {
-            "placements": 1,
-            "files": [
-              "fig_pred_test_all_h.png"
-            ],
-            "max_frame_share": 0.3088
-          },
-          "icons": 0,
-          "effects": {
-            "inline_emphasis_runs": 1,
-            "gradient_uses": 0,
-            "filter_uses": 0,
-            "text_effects": 0
-          },
-          "geometry": {
-            "svg_elements": {
-              "rect": 7,
-              "circle": 0,
-              "ellipse": 0,
-              "line": 9,
-              "polyline": 0,
-              "polygon": 0,
-              "path": 0
-            },
-            "preset_shapes": 0,
-            "preset_names": {},
-            "page_frame_elements": 8,
-            "marker_uses": {
-              "start": 0,
-              "mid": 0,
-              "end": 0
-            }
-          },
-          "native_objects": {
-            "chart": 0,
-            "table": 0,
-            "formula_block": 0,
-            "formula_inline": 0,
-            "other": 0
-          }
-        },
-        "fonts": [
-          "Consolas, Microsoft YaHei, monospace",
-          "Microsoft YaHei, Arial, sans-serif"
-        ],
-        "text_elements": 16,
-        "tspan_elements": 2
-      },
-      "passed": true,
-      "source_sha256": "b990be3c44462fb461f7855703b11cc23787ead67fd788c9f489816e7d74450e"
-    },
-    {
-      "file": "09_classification.svg",
-      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/09_classification.svg",
-      "exists": true,
-      "errors": [],
-      "warnings": [],
-      "info": {
-        "viewbox": "0 0 1280 720",
-        "carrier_receipt": {
-          "text_elements": 16,
-          "images": {
-            "placements": 0,
-            "files": [],
-            "max_frame_share": 0.0
-          },
-          "icons": 1,
-          "effects": {
-            "inline_emphasis_runs": 6,
-            "gradient_uses": 0,
-            "filter_uses": 0,
-            "text_effects": 0
-          },
-          "geometry": {
-            "svg_elements": {
-              "rect": 2,
-              "circle": 0,
-              "ellipse": 0,
-              "line": 9,
-              "polyline": 0,
-              "polygon": 0,
-              "path": 0
-            },
-            "preset_shapes": 0,
-            "preset_names": {},
-            "page_frame_elements": 8,
-            "marker_uses": {
-              "start": 0,
-              "mid": 0,
-              "end": 0
-            }
-          },
-          "native_objects": {
-            "chart": 0,
-            "table": 0,
-            "formula_block": 0,
-            "formula_inline": 0,
-            "other": 0
-          }
-        },
-        "fonts": [
-          "Consolas, Microsoft YaHei, monospace",
-          "Microsoft YaHei, Arial, sans-serif"
-        ],
-        "text_elements": 16,
-        "tspan_elements": 6
-      },
-      "passed": true,
-      "source_sha256": "fd1e405868a45e61e339a64f44c59b13cb7f8cc0ae27c5e5c1749b7a383afa0a"
-    },
-    {
-      "file": "10_shap.svg",
-      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/10_shap.svg",
-      "exists": true,
-      "errors": [],
-      "warnings": [
-        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): group-importance:font-size None -> '20'; text[23]:font-size '20' -> None; g[24]:font-size '20' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
-      ],
-      "info": {
-        "viewbox": "0 0 1280 720",
-        "carrier_receipt": {
-          "text_elements": 19,
-          "images": {
-            "placements": 1,
-            "files": [
-              "fig_shap_beeswarm_h7.png"
-            ],
-            "max_frame_share": 0.255
-          },
-          "icons": 3,
-          "effects": {
-            "inline_emphasis_runs": 1,
-            "gradient_uses": 0,
-            "filter_uses": 0,
-            "text_effects": 0
-          },
-          "geometry": {
-            "svg_elements": {
-              "rect": 9,
-              "circle": 0,
-              "ellipse": 0,
-              "line": 9,
-              "polyline": 0,
-              "polygon": 0,
-              "path": 0
-            },
-            "preset_shapes": 0,
-            "preset_names": {},
-            "page_frame_elements": 8,
-            "marker_uses": {
-              "start": 0,
-              "mid": 0,
-              "end": 0
-            }
-          },
-          "native_objects": {
-            "chart": 0,
-            "table": 0,
-            "formula_block": 0,
-            "formula_inline": 0,
-            "other": 0
-          }
-        },
-        "fonts": [
-          "Consolas, Microsoft YaHei, monospace",
-          "Microsoft YaHei, Arial, sans-serif"
-        ],
-        "text_elements": 19,
-        "tspan_elements": 9
-      },
-      "passed": true,
-      "source_sha256": "b3fa93e5a76af6fafa1b4244b96c14d86d6512fc56b445b20333761d5413f8b9"
-    },
-    {
-      "file": "11_btc_gold.svg",
-      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/11_btc_gold.svg",
-      "exists": true,
-      "errors": [],
-      "warnings": [],
-      "info": {
-        "viewbox": "0 0 1280 720",
-        "carrier_receipt": {
-          "text_elements": 20,
-          "images": {
-            "placements": 0,
-            "files": [],
-            "max_frame_share": 0.0
-          },
-          "icons": 2,
-          "effects": {
-            "inline_emphasis_runs": 1,
-            "gradient_uses": 0,
-            "filter_uses": 0,
-            "text_effects": 0
-          },
-          "geometry": {
-            "svg_elements": {
-              "rect": 7,
-              "circle": 0,
-              "ellipse": 0,
-              "line": 10,
-              "polyline": 0,
-              "polygon": 0,
-              "path": 0
-            },
-            "preset_shapes": 0,
-            "preset_names": {},
-            "page_frame_elements": 8,
-            "marker_uses": {
-              "start": 0,
-              "mid": 0,
-              "end": 0
-            }
-          },
-          "native_objects": {
-            "chart": 1,
-            "table": 0,
-            "formula_block": 0,
-            "formula_inline": 0,
-            "other": 0
-          }
-        },
-        "fonts": [
-          "Consolas, Microsoft YaHei, monospace",
-          "Microsoft YaHei, Arial, sans-serif"
-        ],
-        "text_elements": 20,
-        "tspan_elements": 1
-      },
-      "passed": true,
-      "source_sha256": "fe948d699745f0c1e0739ac3da7cb2f69d7a3f86deb7c0998fa610a42f7e3000"
-    },
-    {
-      "file": "12_valve_shock.svg",
-      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/12_valve_shock.svg",
-      "exists": true,
-      "errors": [],
-      "warnings": [],
-      "info": {
-        "viewbox": "0 0 1280 720",
-        "carrier_receipt": {
-          "text_elements": 14,
-          "images": {
-            "placements": 2,
-            "files": [
-              "fig_shock_tradeup.png",
-              "meme_this_is_fine.jpg"
-            ],
-            "max_frame_share": 0.3132
-          },
-          "icons": 1,
-          "effects": {
-            "inline_emphasis_runs": 5,
-            "gradient_uses": 0,
-            "filter_uses": 0,
-            "text_effects": 0
-          },
-          "geometry": {
-            "svg_elements": {
-              "rect": 5,
-              "circle": 0,
-              "ellipse": 0,
-              "line": 10,
-              "polyline": 0,
-              "polygon": 0,
-              "path": 0
-            },
-            "preset_shapes": 1,
-            "preset_names": {
-              "wedgeRoundRectCallout": 1
-            },
-            "page_frame_elements": 8,
+            "page_frame_elements": 0,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -913,10 +636,427 @@
           "Microsoft YaHei, Arial, sans-serif"
         ],
         "text_elements": 14,
-        "tspan_elements": 6
+        "tspan_elements": 18,
+        "contextual_values": {
+          "colors": [
+            "#16324F",
+            "#3B2A14",
+            "#CBD5E1",
+            "#E2E8F0"
+          ]
+        }
       },
       "passed": true,
-      "source_sha256": "618656cd32b2a581130614bf12be8dd13a5875afb4e5d5d7208a80b707eb2c57"
+      "source_sha256": "791572f0cd86e4ba43508c46e60f8a982fcd5ab379ffae6d1f0ee6998d0b9b9d"
+    },
+    {
+      "file": "07_leaderboard.svg",
+      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/07_leaderboard.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 1,
+            "files": [
+              "dark_leaderboard.png"
+            ],
+            "max_frame_share": 0.3752
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 3,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas, Microsoft YaHei, monospace",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 3,
+        "contextual_values": {
+          "colors": [
+            "#E2E8F0"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "2d22bfcf99d6304c5adee4d7df97e235274271a957c2975b2800501ab4a9bee5"
+    },
+    {
+      "file": "08_horizon_reality.svg",
+      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/08_horizon_reality.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 18,
+          "images": {
+            "placements": 1,
+            "files": [
+              "dark_pred_all_h.png"
+            ],
+            "max_frame_share": 0.3275
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 3,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 13,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 1,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas, Microsoft YaHei, monospace",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 6,
+        "contextual_values": {
+          "colors": [
+            "#334155",
+            "#CBD5E1",
+            "#E2E8F0"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "f47a650757693b14289142d52395d8085586fef4d86ff8196422d4310599461d"
+    },
+    {
+      "file": "09_classification.svg",
+      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/09_classification.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 22,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 3,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas, Microsoft YaHei, monospace",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 22,
+        "tspan_elements": 3,
+        "contextual_values": {
+          "colors": [
+            "#334155",
+            "#CBD5E1",
+            "#E2E8F0"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "76": 2
+        }
+      },
+      "passed": true,
+      "source_sha256": "7a765fb3aa500242d8944d10a9a2d307a64f0ffec76cb478951dc1471a6b95f0"
+    },
+    {
+      "file": "10_shap.svg",
+      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/10_shap.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 18,
+          "images": {
+            "placements": 1,
+            "files": [
+              "dark_shap_h7.png"
+            ],
+            "max_frame_share": 0.3
+          },
+          "icons": 2,
+          "effects": {
+            "inline_emphasis_runs": 4,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 11,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas, Microsoft YaHei, monospace",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 8,
+        "contextual_values": {
+          "colors": [
+            "#334155",
+            "#64748B",
+            "#CBD5E1",
+            "#E2E8F0"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "461b73a520b28834fe11f999c9abac07b2ec1d0f0b1da71d7eaaef3ccbb97226"
+    },
+    {
+      "file": "11_btc_gold.svg",
+      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/11_btc_gold.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 2,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 12,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 1,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas, Microsoft YaHei, monospace",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 1,
+        "contextual_values": {
+          "colors": [
+            "#334155",
+            "#CBD5E1",
+            "#E2E8F0"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "68": 2
+        }
+      },
+      "passed": true,
+      "source_sha256": "819ee204837b8cf52d3ec22ae851e262c93945ff63dd53798e33ca84787e536f"
+    },
+    {
+      "file": "12_valve_shock.svg",
+      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/12_valve_shock.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 13,
+          "images": {
+            "placements": 1,
+            "files": [
+              "dark_shock.png"
+            ],
+            "max_frame_share": 0.3414
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 4,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas, Microsoft YaHei, monospace",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 13,
+        "tspan_elements": 6,
+        "contextual_values": {
+          "colors": [
+            "#2A1820",
+            "#CBD5E1",
+            "#E2E8F0"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "220bb2b8949fead7413c87865fe1271bb14caf169b370989c8ea49b976672083"
     },
     {
       "file": "13_backtest.svg",
@@ -931,9 +1071,9 @@
           "images": {
             "placements": 1,
             "files": [
-              "fig_backtest_nav.png"
+              "dark_backtest.png"
             ],
-            "max_frame_share": 0.1929
+            "max_frame_share": 0.2243
           },
           "icons": 0,
           "effects": {
@@ -944,17 +1084,17 @@
           },
           "geometry": {
             "svg_elements": {
-              "rect": 5,
+              "rect": 7,
               "circle": 0,
               "ellipse": 0,
-              "line": 15,
+              "line": 7,
               "polyline": 0,
               "polygon": 0,
               "path": 0
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 8,
+            "page_frame_elements": 0,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -974,27 +1114,34 @@
           "Microsoft YaHei, Arial, sans-serif"
         ],
         "text_elements": 40,
-        "tspan_elements": 2
+        "tspan_elements": 3,
+        "contextual_values": {
+          "colors": [
+            "#CBD5E1"
+          ]
+        }
       },
       "passed": true,
-      "source_sha256": "face71cf9337ab753a5e007882ac4f68d7ef5efcd939b5d78acfe318d7799b08"
+      "source_sha256": "11496e0a74889fbe564caf43b9d8d9ec3074fe11dfab1e36e83c2623b87fea98"
     },
     {
-      "file": "14_acceptance.svg",
-      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/14_acceptance.svg",
+      "file": "14_demo_app.svg",
+      "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/14_demo_app.svg",
       "exists": true,
       "errors": [],
       "warnings": [],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 25,
+          "text_elements": 14,
           "images": {
-            "placements": 0,
-            "files": [],
-            "max_frame_share": 0.0
+            "placements": 1,
+            "files": [
+              "app_demo_dark.png"
+            ],
+            "max_frame_share": 0.362
           },
-          "icons": 6,
+          "icons": 4,
           "effects": {
             "inline_emphasis_runs": 0,
             "gradient_uses": 0,
@@ -1003,17 +1150,17 @@
           },
           "geometry": {
             "svg_elements": {
-              "rect": 2,
-              "circle": 0,
+              "rect": 9,
+              "circle": 3,
               "ellipse": 0,
-              "line": 16,
+              "line": 1,
               "polyline": 0,
               "polygon": 0,
               "path": 0
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 8,
+            "page_frame_elements": 0,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -1032,11 +1179,16 @@
           "Consolas, Microsoft YaHei, monospace",
           "Microsoft YaHei, Arial, sans-serif"
         ],
-        "text_elements": 25,
-        "tspan_elements": 9
+        "text_elements": 14,
+        "tspan_elements": 4,
+        "contextual_values": {
+          "colors": [
+            "#CBD5E1"
+          ]
+        }
       },
       "passed": true,
-      "source_sha256": "3a67ad9d4ff84609baddf67fc13303a312cc0ceaf74c88156116e6517552854f"
+      "source_sha256": "193156ed369a7cd691581223974dfa3fb54c4702bb603d88dfd021b25300f2ac"
     },
     {
       "file": "15_my_bill.svg",
@@ -1058,28 +1210,28 @@
               "m9_2022_sold.jpeg",
               "m9_now.jpeg"
             ],
-            "max_frame_share": 0.184
+            "max_frame_share": 0.1744
           },
           "icons": 0,
           "effects": {
-            "inline_emphasis_runs": 6,
+            "inline_emphasis_runs": 7,
             "gradient_uses": 0,
             "filter_uses": 0,
             "text_effects": 0
           },
           "geometry": {
             "svg_elements": {
-              "rect": 14,
+              "rect": 19,
               "circle": 0,
               "ellipse": 0,
-              "line": 9,
+              "line": 1,
               "polyline": 0,
               "polygon": 0,
               "path": 0
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 8,
+            "page_frame_elements": 0,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -1099,56 +1251,58 @@
           "Microsoft YaHei, Arial, sans-serif"
         ],
         "text_elements": 21,
-        "tspan_elements": 6,
+        "tspan_elements": 7,
         "contextual_values": {
           "colors": [
+            "#B91C1C",
+            "#CBD5E1",
+            "#E2E8F0",
+            "#F4F6F8",
             "#FFFFFF"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "e96a9cdf273dcb9204fa3a1666fd90f839636aae46c336c7eeea302af6f0a97f"
+      "source_sha256": "27904c4cb2e901bc55bd68141afa7ffdd78ddec359a215203ceba99240f91f5a"
     },
     {
       "file": "16_huanledou.svg",
       "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/16_huanledou.svg",
       "exists": true,
       "errors": [],
-      "warnings": [
-        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): reply:fill None -> '#E6EDF3'; reply:font-size None -> '28'; text[35]:fill '#E6EDF3' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
-      ],
+      "warnings": [],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 13,
+          "text_elements": 14,
           "images": {
             "placements": 2,
             "files": [
               "meme_huanledou_drop.png",
               "meme_kurumi.png"
             ],
-            "max_frame_share": 0.16
+            "max_frame_share": 0.1548
           },
           "icons": 0,
           "effects": {
-            "inline_emphasis_runs": 3,
+            "inline_emphasis_runs": 2,
             "gradient_uses": 0,
             "filter_uses": 0,
             "text_effects": 0
           },
           "geometry": {
             "svg_elements": {
-              "rect": 4,
+              "rect": 8,
               "circle": 0,
               "ellipse": 0,
-              "line": 9,
+              "line": 1,
               "polyline": 0,
               "polygon": 0,
               "path": 0
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 8,
+            "page_frame_elements": 0,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -1167,20 +1321,24 @@
           "Consolas, Microsoft YaHei, monospace",
           "Microsoft YaHei, Arial, sans-serif"
         ],
-        "text_elements": 13,
-        "tspan_elements": 3
+        "text_elements": 14,
+        "tspan_elements": 3,
+        "contextual_values": {
+          "colors": [
+            "#334155",
+            "#CBD5E1"
+          ]
+        }
       },
       "passed": true,
-      "source_sha256": "b1d05cdb80ca68acf6e2898b6cddabcac41cb62fcad3b12fee58177c1b931edc"
+      "source_sha256": "30c01ffcfb8ed58fc117a1343157fa12bb3d0ebbe5c9dd9347a4f212d30997ed"
     },
     {
       "file": "17_ending.svg",
       "path": "/Users/liutongsheng/Downloads/my_project/machine_learn_homework/projects/cs2_index_talk_20261123/svg_output/17_ending.svg",
       "exists": true,
       "errors": [],
-      "warnings": [
-        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): hero-slogan:font-size None -> '120'; hero-slogan:font-weight None -> 'bold'; text[36]:font-size '120' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
-      ],
+      "warnings": [],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
@@ -1192,24 +1350,24 @@
           },
           "icons": 0,
           "effects": {
-            "inline_emphasis_runs": 1,
+            "inline_emphasis_runs": 0,
             "gradient_uses": 0,
             "filter_uses": 0,
             "text_effects": 0
           },
           "geometry": {
             "svg_elements": {
-              "rect": 1,
+              "rect": 9,
               "circle": 1,
               "ellipse": 0,
-              "line": 9,
+              "line": 0,
               "polyline": 0,
               "polygon": 0,
               "path": 1
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 8,
+            "page_frame_elements": 1,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -1229,10 +1387,16 @@
           "Microsoft YaHei, Arial, sans-serif"
         ],
         "text_elements": 16,
-        "tspan_elements": 3
+        "tspan_elements": 3,
+        "contextual_values": {
+          "colors": [
+            "#334155",
+            "#CBD5E1"
+          ]
+        }
       },
       "passed": true,
-      "source_sha256": "2041f42dade36aecbfb6f45541441fbd432e887d807aa083132667d5190a78b9"
+      "source_sha256": "64e73bd3ba367b62b33273c7991fb8e7f0e425f828376210b32406de2f72b991"
     }
   ]
 }

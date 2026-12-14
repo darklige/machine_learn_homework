@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="186" height="28" rx="14" fill="#1E293B"/>
+    <text x="149" y="56" font-size="14" font-weight="bold" fill="#38BDF8" text-anchor="middle">02 · 数据与特征工程</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">04 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#38BDF8"/>
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">75 维特征工程构造，以及我们踩过的两个坑</text>
+  </g>
+
+  <g id="chart-bg" data-pptx-role="decoration" data-pptx-bounds="56 142 668 510">
+    <rect x="56" y="142" width="668" height="510" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+  </g>
+
+  <g id="feature-groups" data-pptx-replace-with="chart" data-pptx-bounds="64 152 648 488" data-pptx-fallback-sha256="5db271d9583cf8621126711fa6b6ef6f8de5d8867fa9beb30681cbf787928136">
+    <metadata type="application/json">{"name": "feature-groups", "x": 64, "y": 152, "width": 648, "height": 488, "type": "bar", "grouping": "clustered", "plot_area": {"x": 236, "y": 176, "width": 430, "height": 440}, "gap_width": 76, "categories": ["价格技术指标", "官方与赛事事件", "全网成交量能", "竞品游戏热度", "CS2在线人数", "K-Means状态", "美元人民币汇率", "星期与周末"], "series": [{"name": "特征数量", "values": [33, 11, 10, 10, 7, 3, 2, 2], "point_colors": ["#F59E0B", "#38BDF8", "#38BDF8", "#38BDF8", "#38BDF8", "#64748B", "#64748B", "#64748B"]}], "data_labels": {"show_value": true, "position": "outside_end", "font_size": 18, "bold": true, "color": "#E2E8F0"}, "axes": {"value": {"visible": false, "minimum": 0, "maximum": 38, "major_gridlines": false}, "category": {"visible": true}}, "style": {"text_color": "#E2E8F0", "axis_color": "#334155", "chart_area_fill": "none", "plot_area_fill": "none", "font_size": 18}}</metadata>
+    <g id="feature-groups-chartArea">
+      <line id="feature-groups-axis" x1="236" y1="176" x2="236" y2="616" stroke="#334155" stroke-width="1"/>
+      <g font-size="18" fill="#E2E8F0" text-anchor="end">
+        <text x="222" y="210">价格技术指标</text>
+        <text x="222" y="265">官方与赛事事件</text>
+        <text x="222" y="320">全网成交量能</text>
+        <text x="222" y="375">竞品游戏热度</text>
+        <text x="222" y="430">CS2在线人数</text>
+        <text x="222" y="485">K-Means状态</text>
+        <text x="222" y="540">美元人民币汇率</text>
+        <text x="222" y="595">星期与周末</text>
+      </g>
+      <!-- chart-plot-area: object=feature-groups | 236,176,666,616 -->
+      <rect x="236" y="188" width="373.4" height="30" fill="#F59E0B"/>
+      <rect x="236" y="243" width="124.5" height="30" fill="#38BDF8"/>
+      <rect x="236" y="298" width="113.2" height="30" fill="#38BDF8"/>
+      <rect x="236" y="353" width="113.2" height="30" fill="#38BDF8"/>
+      <rect x="236" y="408" width="79.2" height="30" fill="#38BDF8"/>
+      <rect x="236" y="463" width="33.9" height="30" fill="#64748B"/>
+      <rect x="236" y="518" width="22.6" height="30" fill="#64748B"/>
+      <rect x="236" y="573" width="22.6" height="30" fill="#64748B"/>
+      <g font-family="Consolas, Microsoft YaHei, monospace" font-size="18" font-weight="bold" fill="#E2E8F0">
+        <text x="620" y="210">33</text>
+        <text x="372" y="265">11</text>
+        <text x="360" y="320">10</text>
+        <text x="360" y="375">10</text>
+        <text x="326" y="430">7</text>
+        <text x="281" y="485">3</text>
+        <text x="270" y="540">2</text>
+        <text x="270" y="595">2</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="principle-card" data-pptx-bounds="748 142 476 142">
+    <rect x="748" y="142" width="476" height="142" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <use data-icon="tabler-filled/puzzle" x="772" y="162" width="24" height="24" fill="#F59E0B"/>
+    <text x="806" y="182" font-size="20" font-weight="bold" fill="#F1F5F9">核心预处理原则：平稳化与去量纲</text>
+    <text x="772" y="218" font-size="15.5" fill="#CBD5E1">平台收录成交笔数三年涨了几千倍，原始数值无法直接对比；<tspan x="772" dy="28">因此统一转为</tspan><tspan fill="#F59E0B" font-weight="bold">对数收益率与滚动均值比率</tspan>，不放绝对价格。</text>
+  </g>
+
+  <g id="pitfall-1" data-pptx-bounds="748 300 476 166">
+    <rect x="748" y="300" width="476" height="166" rx="12" fill="#162032" stroke="#F87171" stroke-opacity="0.55" stroke-width="1"/>
+    <use data-icon="tabler-filled/alert-triangle" x="772" y="320" width="24" height="24" fill="#F87171"/>
+    <text x="806" y="340" font-size="20" font-weight="bold" fill="#F87171">真实踩坑 1：树模型偷懒“背日历”</text>
+    <text x="772" y="376" font-size="16" fill="#E2E8F0">初版特征里放了“每月几号 (day of month)”，结果在 7 天<tspan x="772" dy="28">SHAP 重要性里高居第 2！因为样本不足 3 年，树模型直接</tspan><tspan x="772" dy="28">记住了具体日期的涨跌 → </tspan><tspan fill="#F59E0B" font-weight="bold">果断删掉重跑，杜绝伪规律</tspan></text>
+  </g>
+
+  <g id="pitfall-2" data-pptx-bounds="748 482 476 170">
+    <rect x="748" y="482" width="476" height="170" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <use data-icon="tabler-filled/bulb" x="772" y="502" width="24" height="24" fill="#38BDF8"/>
+    <text x="806" y="522" font-size="20" font-weight="bold" fill="#38BDF8">真实踩坑 2：K-Means 被暴跌离群点带偏</text>
+    <text x="772" y="558" font-size="16" fill="#E2E8F0">本想用波动率和动量聚出“牛市 / 震荡 / 熊市”三种状态，<tspan x="772" dy="28">结果 2025.10 极端暴跌把两个簇全部吸走，剩下 1005 天</tspan><tspan x="772" dy="28">全挤在“常态簇”里，验证了课上讲的</tspan><tspan fill="#38BDF8" font-weight="bold"> K-Means 怕离群点</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1"/>
+    <text x="56" y="694" font-size="14" fill="#94A3B8">价格组涵盖滞后收益、均线偏离、RSI、MACD、布林带与日内已实现波动率；竞品月度峰值统一推迟至次月 1 日生效</text>
+  </g>
+</svg>

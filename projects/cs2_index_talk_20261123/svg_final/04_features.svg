@@ -1,71 +1,89 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
-  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#12161C" />
-  <g id="hud-frame" data-pptx-role="decoration" data-pptx-bounds="20 20 1240 680" stroke="#F5A623" stroke-opacity="0.6" stroke-width="2">
-    <line x1="24" y1="24" x2="60" y2="24" /><line x1="24" y1="24" x2="24" y2="60" />
-    <line x1="1220" y1="24" x2="1256" y2="24" /><line x1="1256" y1="24" x2="1256" y2="60" />
-    <line x1="24" y1="696" x2="60" y2="696" /><line x1="24" y1="660" x2="24" y2="696" />
-    <line x1="1220" y1="696" x2="1256" y2="696" /><line x1="1256" y1="660" x2="1256" y2="696" />
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A" />
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="186" height="28" rx="14" fill="#1E293B" />
+    <text x="149" y="56" font-size="14" font-weight="bold" fill="#38BDF8" text-anchor="middle">02 · 数据与特征工程</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">04 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#38BDF8" />
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">75 维特征工程构造，以及我们踩过的两个坑</text>
   </g>
-  <g id="header" data-pptx-bounds="56 36 1168 100">
-    <g font-family="Consolas, Microsoft YaHei, monospace" font-size="20">
-      <text x="56" y="62" fill="#F5A623" font-weight="bold">ROUND 04 · 开局：认识对手</text>
-      <text x="1224" y="62" fill="#8B98A9" text-anchor="end">04 / 17</text>
-    </g>
-    <text x="56" y="116" font-size="44" font-weight="bold" fill="#E6EDF3">75 个特征，和一个被开除的“几号”</text>
+
+  <g id="chart-bg" data-pptx-role="decoration" data-pptx-bounds="56 142 668 510">
+    <rect x="56" y="142" width="668" height="510" rx="12" fill="#162032" stroke="#293548" stroke-width="1" />
   </g>
-  <g id="feature-groups" data-pptx-replace-with="chart" data-pptx-bounds="40 140 716 500" data-pptx-fallback-sha256="152316a44599f01eb1d052febfc28c566b42df14c1db4133327211363d0f1e54">
-    <metadata type="application/json">{"name": "feature-groups", "x": 40, "y": 140, "width": 716, "height": 500, "type": "bar", "grouping": "clustered", "plot_area": {"x": 236, "y": 160, "width": 480, "height": 450}, "gap_width": 76, "categories": ["price 价格", "event 事件", "volume 成交量", "competitor 竞品", "players 在线人数", "regime 市场状态", "fx 汇率", "calendar 日历"], "series": [{"name": "特征数量", "values": [33, 11, 10, 10, 7, 3, 2, 2], "point_colors": ["#F5A623", "#4CC2FF", "#4CC2FF", "#4CC2FF", "#4CC2FF", "#4CC2FF", "#4CC2FF", "#4CC2FF"]}], "data_labels": {"show_value": true, "position": "outside_end", "font_size": 20, "bold": true, "color": "#E6EDF3"}, "axes": {"value": {"visible": false, "minimum": 0, "maximum": 37.7, "major_gridlines": false}, "category": {"visible": true}}, "style": {"text_color": "#E6EDF3", "axis_color": "#2D3742", "chart_area_fill": "none", "plot_area_fill": "none", "font_size": 20}}</metadata>
+
+  <g id="feature-groups" data-pptx-replace-with="chart" data-pptx-bounds="64 152 648 488" data-pptx-fallback-sha256="5db271d9583cf8621126711fa6b6ef6f8de5d8867fa9beb30681cbf787928136">
+    <metadata type="application/json">{"name": "feature-groups", "x": 64, "y": 152, "width": 648, "height": 488, "type": "bar", "grouping": "clustered", "plot_area": {"x": 236, "y": 176, "width": 430, "height": 440}, "gap_width": 76, "categories": ["价格技术指标", "官方与赛事事件", "全网成交量能", "竞品游戏热度", "CS2在线人数", "K-Means状态", "美元人民币汇率", "星期与周末"], "series": [{"name": "特征数量", "values": [33, 11, 10, 10, 7, 3, 2, 2], "point_colors": ["#F59E0B", "#38BDF8", "#38BDF8", "#38BDF8", "#38BDF8", "#64748B", "#64748B", "#64748B"]}], "data_labels": {"show_value": true, "position": "outside_end", "font_size": 18, "bold": true, "color": "#E2E8F0"}, "axes": {"value": {"visible": false, "minimum": 0, "maximum": 38, "major_gridlines": false}, "category": {"visible": true}}, "style": {"text_color": "#E2E8F0", "axis_color": "#334155", "chart_area_fill": "none", "plot_area_fill": "none", "font_size": 18}}</metadata>
     <g id="feature-groups-chartArea">
-      <line id="feature-groups-axis" x1="236" y1="160" x2="236" y2="610" stroke="#2D3742" stroke-width="1" />
-      <g font-size="20" fill="#E6EDF3" text-anchor="end">
-        <text x="224" y="195">price 价格</text>
-        <text x="224" y="251">event 事件</text>
-        <text x="224" y="307">volume 成交量</text>
-        <text x="224" y="364">competitor 竞品</text>
-        <text x="224" y="420">players 在线人数</text>
-        <text x="224" y="476">regime 市场状态</text>
-        <text x="224" y="532">fx 汇率</text>
-        <text x="224" y="589">calendar 日历</text>
+      <line id="feature-groups-axis" x1="236" y1="176" x2="236" y2="616" stroke="#334155" stroke-width="1" />
+      <g font-size="18" fill="#E2E8F0" text-anchor="end">
+        <text x="222" y="210">价格技术指标</text>
+        <text x="222" y="265">官方与赛事事件</text>
+        <text x="222" y="320">全网成交量能</text>
+        <text x="222" y="375">竞品游戏热度</text>
+        <text x="222" y="430">CS2在线人数</text>
+        <text x="222" y="485">K-Means状态</text>
+        <text x="222" y="540">美元人民币汇率</text>
+        <text x="222" y="595">星期与周末</text>
       </g>
       
-      <rect x="236" y="172.1" width="420.0" height="32" fill="#F5A623" />
-      <rect x="236" y="228.4" width="140.0" height="32" fill="#4CC2FF" />
-      <rect x="236" y="284.6" width="127.3" height="32" fill="#4CC2FF" />
-      <rect x="236" y="340.9" width="127.3" height="32" fill="#4CC2FF" />
-      <rect x="236" y="397.1" width="89.1" height="32" fill="#4CC2FF" />
-      <rect x="236" y="453.4" width="38.2" height="32" fill="#4CC2FF" />
-      <rect x="236" y="509.6" width="25.5" height="32" fill="#4CC2FF" />
-      <rect x="236" y="565.9" width="25.5" height="32" fill="#4CC2FF" />
-      <g font-family="Consolas, Microsoft YaHei, monospace" font-size="20" font-weight="bold" fill="#E6EDF3">
-        <text x="666.0" y="195">33</text>
-        <text x="386.0" y="251">11</text>
-        <text x="373.3" y="307">10</text>
-        <text x="373.3" y="364">10</text>
-        <text x="335.1" y="420">7</text>
-        <text x="284.2" y="476">3</text>
-        <text x="271.5" y="532">2</text>
-        <text x="271.5" y="589">2</text>
+      <rect x="236" y="188" width="373.4" height="30" fill="#F59E0B" />
+      <rect x="236" y="243" width="124.5" height="30" fill="#38BDF8" />
+      <rect x="236" y="298" width="113.2" height="30" fill="#38BDF8" />
+      <rect x="236" y="353" width="113.2" height="30" fill="#38BDF8" />
+      <rect x="236" y="408" width="79.2" height="30" fill="#38BDF8" />
+      <rect x="236" y="463" width="33.9" height="30" fill="#64748B" />
+      <rect x="236" y="518" width="22.6" height="30" fill="#64748B" />
+      <rect x="236" y="573" width="22.6" height="30" fill="#64748B" />
+      <g font-family="Consolas, Microsoft YaHei, monospace" font-size="18" font-weight="bold" fill="#E2E8F0">
+        <text x="620" y="210">33</text>
+        <text x="372" y="265">11</text>
+        <text x="360" y="320">10</text>
+        <text x="360" y="375">10</text>
+        <text x="326" y="430">7</text>
+        <text x="281" y="485">3</text>
+        <text x="270" y="540">2</text>
+        <text x="270" y="595">2</text>
       </g>
     </g>
   </g>
-  <g id="principle" data-pptx-bounds="776 148 448 132">
-    <text x="776" y="178" font-size="20" fill="#8B98A9">原则</text>
-    <text x="776" y="218" font-size="28" fill="#E6EDF3">只用<tspan fill="#F5A623" font-weight="bold">收益率和比率</tspan>，</text>
-    <text x="776" y="258" font-size="28" fill="#E6EDF3">不放价格水平</text>
-  </g>
-  <g id="pitfall-card" data-pptx-bounds="776 296 448 340">
-    <rect x="776" y="296" width="448" height="340" rx="4" fill="#1C232D" stroke="#E5484D" stroke-opacity="0.6" stroke-width="1" />
+
+  <g id="principle-card" data-pptx-bounds="748 142 476 142">
+    <rect x="748" y="142" width="476" height="142" rx="12" fill="#162032" stroke="#293548" stroke-width="1" />
     
-  <g transform="translate(800, 316) scale(1.33333)" fill="#E5484D">
+  <g transform="translate(772, 162)" fill="#F59E0B">
+    <path d="M10 2a3 3 0 0 1 2.995 2.824l.005 .176v1h3a2 2 0 0 1 1.995 1.85l.005 .15v3h1a3 3 0 0 1 .176 5.995l-.176 .005h-1v3a2 2 0 0 1 -1.85 1.995l-.15 .005h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-1a1 1 0 0 0 -1.993 -.117l-.007 .117v1a2 2 0 0 1 -1.85 1.995l-.15 .005h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 1.85 -1.995l.15 -.005h1a1 1 0 0 0 .117 -1.993l-.117 -.007h-1a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 1.85 -1.995l.15 -.005h3v-1a3 3 0 0 1 3 -3z" />
+  </g>
+    <text x="806" y="182" font-size="20" font-weight="bold" fill="#F1F5F9">核心预处理原则：平稳化与去量纲</text>
+    <text fill="#CBD5E1" font-size="15.5" x="772" y="218">平台收录成交笔数三年涨了几千倍，原始数值无法直接对比；</text><text fill="#CBD5E1" font-size="15.5" x="772" y="246"><tspan>因此统一转为</tspan><tspan fill="#F59E0B" font-weight="bold">对数收益率与滚动均值比率</tspan>，不放绝对价格。</text></g>
+
+  <g id="pitfall-1" data-pptx-bounds="748 300 476 166">
+    <rect x="748" y="300" width="476" height="166" rx="12" fill="#162032" stroke="#F87171" stroke-opacity="0.55" stroke-width="1" />
+    
+  <g transform="translate(772, 320)" fill="#F87171">
     <path d="M12 1.67c.955 0 1.845 .467 2.39 1.247l.105 .16l8.114 13.548a2.914 2.914 0 0 1 -2.307 4.363l-.195 .008h-16.225a2.914 2.914 0 0 1 -2.582 -4.2l.099 -.185l8.11 -13.538a2.914 2.914 0 0 1 2.491 -1.403zm.01 13.33l-.127 .007a1 1 0 0 0 0 1.986l.117 .007l.127 -.007a1 1 0 0 0 0 -1.986l-.117 -.007zm-.01 -7a1 1 0 0 0 -.993 .883l-.007 .117v4l.007 .117a1 1 0 0 0 1.986 0l.007 -.117v-4l-.007 -.117a1 1 0 0 0 -.993 -.883z" />
   </g>
-    <text x="844" y="342" font-family="Consolas, Microsoft YaHei, monospace" font-size="20" font-weight="bold" fill="#E5484D">踩坑记录</text>
-    <text font-size="20" fill="#E6EDF3" x="800" y="388">“几号”曾在 h=7 的 SHAP 里排第 2</text><text font-size="20" fill="#E6EDF3" x="800" y="420"><tspan>样本不足 3 年，模型在</tspan><tspan fill="#E5484D" font-weight="bold">背日历</tspan></text><text x="800" y="452" font-size="20" fill="#F5A623" font-weight="bold">→ 删掉，重跑</text>
-    <line x1="800" y1="478" x2="1200" y2="478" stroke="#2D3742" stroke-width="1" />
-    <text font-size="20" fill="#E6EDF3" x="800" y="514">K-Means 本想分出“跌 / 震荡 / 涨”</text><text font-size="20" fill="#E6EDF3" x="800" y="546">结果只分出：暴跌 / 暴跌后修复 /</text><text font-size="20" fill="#E6EDF3" x="800" y="578">常态（1005 天都在“常态”）</text><text x="800" y="614" font-size="16" fill="#8B98A9">→ SHAP 与消融都显示它几乎没有贡献</text>
+    <text x="806" y="340" font-size="20" font-weight="bold" fill="#F87171">真实踩坑 1：树模型偷懒“背日历”</text>
+    <text fill="#E2E8F0" font-size="16" x="772" y="376">初版特征里放了“每月几号 (day of month)”，结果在 7 天</text><text fill="#E2E8F0" font-size="16" x="772" y="404">SHAP 重要性里高居第 2！因为样本不足 3 年，树模型直接</text><text fill="#E2E8F0" font-size="16" x="772" y="432"><tspan>记住了具体日期的涨跌 → </tspan><tspan fill="#F59E0B" font-weight="bold">果断删掉重跑，杜绝伪规律</tspan></text></g>
+
+  <g id="pitfall-2" data-pptx-bounds="748 482 476 170">
+    <rect x="748" y="482" width="476" height="170" rx="12" fill="#162032" stroke="#293548" stroke-width="1" />
+    
+  <g transform="translate(772, 502)" fill="#38BDF8">
+    <path d="M4 11a1 1 0 0 1 .117 1.993l-.117 .007h-1a1 1 0 0 1 -.117 -1.993l.117 -.007h1z" />
+    <path d="M12 2a1 1 0 0 1 .993 .883l.007 .117v1a1 1 0 0 1 -1.993 .117l-.007 -.117v-1a1 1 0 0 1 1 -1z" />
+    <path d="M21 11a1 1 0 0 1 .117 1.993l-.117 .007h-1a1 1 0 0 1 -.117 -1.993l.117 -.007h1z" />
+    <path d="M4.893 4.893a1 1 0 0 1 1.32 -.083l.094 .083l.7 .7a1 1 0 0 1 -1.32 1.497l-.094 -.083l-.7 -.7a1 1 0 0 1 0 -1.414z" />
+    <path d="M17.693 4.893a1 1 0 0 1 1.497 1.32l-.083 .094l-.7 .7a1 1 0 0 1 -1.497 -1.32l.083 -.094l.7 -.7z" />
+    <path d="M14 18a1 1 0 0 1 1 1a3 3 0 0 1 -6 0a1 1 0 0 1 .883 -.993l.117 -.007h4z" />
+    <path d="M12 6a6 6 0 0 1 3.6 10.8a1 1 0 0 1 -.471 .192l-.129 .008h-6a1 1 0 0 1 -.6 -.2a6 6 0 0 1 3.6 -10.8z" />
   </g>
-  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 664 1168 42">
-    <line x1="56" y1="672" x2="1224" y2="672" stroke="#2D3742" stroke-width="1" />
-    <text x="56" y="696" font-size="16" fill="#8B98A9">特征定义见 src/features.py；所有滚动特征只用 t 日及以前的数据</text>
+    <text x="806" y="522" font-size="20" font-weight="bold" fill="#38BDF8">真实踩坑 2：K-Means 被暴跌离群点带偏</text>
+    <text fill="#E2E8F0" font-size="16" x="772" y="558">本想用波动率和动量聚出“牛市 / 震荡 / 熊市”三种状态，</text><text fill="#E2E8F0" font-size="16" x="772" y="586">结果 2025.10 极端暴跌把两个簇全部吸走，剩下 1005 天</text><text fill="#E2E8F0" font-size="16" x="772" y="614"><tspan>全挤在“常态簇”里，验证了课上讲的</tspan><tspan fill="#38BDF8" font-weight="bold"> K-Means 怕离群点</tspan></text></g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1" />
+    <text x="56" y="694" font-size="14" fill="#94A3B8">价格组涵盖滞后收益、均线偏离、RSI、MACD、布林带与日内已实现波动率；竞品月度峰值统一推迟至次月 1 日生效</text>
   </g>
 </svg>

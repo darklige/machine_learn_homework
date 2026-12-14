@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="186" height="28" rx="14" fill="#1E293B"/>
+    <text x="149" y="56" font-size="14" font-weight="bold" fill="#34D399" text-anchor="middle">04 · 实验结果与复盘</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">09 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#34D399"/>
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">涨跌三分类实验：为什么随机森林跑不过“闭眼猜跌”？</text>
+  </g>
+
+  <g id="rf-card" data-pptx-bounds="56 146 544 236">
+    <rect x="56" y="146" width="544" height="236" rx="12" fill="#162032" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="88" y="188" font-size="20" font-weight="bold" fill="#38BDF8">随机森林分类器（7 天验证集最优）</text>
+    <text x="88" y="286" font-family="Consolas, Microsoft YaHei, monospace" font-size="76" font-weight="bold" fill="#38BDF8">66.4%</text>
+    <text x="88" y="334" font-size="18" fill="#CBD5E1">测试集准确率　·　Macro-F1 = <tspan font-family="Consolas, Microsoft YaHei, monospace" fill="#F59E0B" font-weight="bold">0.292</tspan></text>
+    <text x="88" y="364" font-size="15" fill="#94A3B8">看似超过 60%，但还要跟极简策略比一比……</text>
+  </g>
+
+  <g id="vs-badge" data-pptx-bounds="610 232 60 60">
+    <circle cx="640" cy="262" r="26" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="640" y="269" font-family="Consolas, Microsoft YaHei, monospace" font-size="20" font-weight="bold" fill="#94A3B8" text-anchor="middle">VS</text>
+  </g>
+
+  <g id="always-down-card" data-pptx-bounds="680 146 544 236">
+    <rect x="680" y="146" width="544" height="236" rx="12" fill="#162032" stroke="#F87171" stroke-opacity="0.65" stroke-width="1.5"/>
+    <text x="712" y="188" font-size="20" font-weight="bold" fill="#F87171">“每天闭眼猜下跌”参考策略</text>
+    <text x="712" y="286" font-family="Consolas, Microsoft YaHei, monospace" font-size="76" font-weight="bold" fill="#F87171">73.8%</text>
+    <text x="712" y="334" font-size="18" fill="#F1F5F9">测试集准确率　·　<tspan fill="#F87171" font-weight="bold">不用任何特征反而赢了 7.4%</tspan></text>
+    <text x="712" y="364" font-size="15" fill="#94A3B8">30 天跨度更夸张：测试段“跌”占 92.1%，无一日上涨</text>
+  </g>
+
+  <g id="confusion-panel" data-pptx-bounds="56 404 1168 248">
+    <rect x="56" y="404" width="1168" height="248" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <text x="84" y="442" font-size="20" font-weight="bold" fill="#F1F5F9">拆开 7 天随机森林的混淆矩阵，原因一目了然：</text>
+
+    <rect x="84" y="462" width="352" height="86" rx="8" fill="#1E293B"/>
+    <text x="108" y="494" font-size="17" fill="#CBD5E1">真实“下跌”共 110 天</text>
+    <text x="108" y="528" font-size="22" font-weight="bold" fill="#34D399">猜对 98 天（召回率 89%）</text>
+
+    <rect x="464" y="462" width="352" height="86" rx="8" fill="#1E293B"/>
+    <text x="488" y="494" font-size="17" fill="#CBD5E1">真实“持平”共 25 天</text>
+    <text x="488" y="528" font-size="22" font-weight="bold" fill="#F87171">猜对 0 天（全部漏判）</text>
+
+    <rect x="844" y="462" width="352" height="86" rx="8" fill="#1E293B"/>
+    <text x="868" y="494" font-size="17" fill="#CBD5E1">真实“上涨”共 14 天</text>
+    <text x="868" y="528" font-size="22" font-weight="bold" fill="#F87171">仅猜对 1 天（反弹难测）</text>
+
+    <use data-icon="tabler-filled/bulb" x="84" y="576" width="24" height="24" fill="#F59E0B"/>
+    <text x="118" y="596" font-size="17" fill="#E2E8F0"><tspan fill="#F59E0B" font-weight="bold">实验启示：</tspan>训练段涨/平/跌大致三等分，但测试段遭遇单边熊市，样本分布发生剧烈偏移（Covariate / Label Shift）；</text>
+    <text x="118" y="626" font-size="16" fill="#94A3B8">模型只能识别“下跌趋势还在继续”，对偶发的短线反弹几乎没有提前区分能力；1 天分类上反而是简单动量规则（昨天涨今天猜涨）F1 最高。</text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1"/>
+    <text x="56" y="694" font-size="14" fill="#94A3B8">持平阈值按训练段对数收益绝对值的 1/3 分位数设定（1 天 ±0.15%，7 天 ±0.80%，30 天 ±2.15%）</text>
+  </g>
+</svg>

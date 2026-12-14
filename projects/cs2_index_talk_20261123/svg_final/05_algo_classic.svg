@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A" />
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="186" height="28" rx="14" fill="#1E293B" />
+    <text x="149" y="56" font-size="14" font-weight="bold" fill="#F59E0B" text-anchor="middle">03 · 课程算法与建模</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">05 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#F59E0B" />
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">算法原理与实战（一）：线性正则化、PCA+KNN 与核方法</text>
+  </g>
+
+  <g id="algo-linear" data-pptx-bounds="56 142 570 242">
+    <rect x="56" y="142" width="570" height="242" rx="12" fill="#162032" stroke="#293548" stroke-width="1" />
+    <rect x="56" y="142" width="570" height="5" rx="2" fill="#38BDF8" />
+    <text x="80" y="182" font-size="20" font-weight="bold" fill="#F1F5F9">1. 线性 / 逻辑回归 → 正则化（Ridge &amp; Lasso）</text>
+    <text fill="#CBD5E1" font-size="15" x="80" y="216"><tspan fill="#38BDF8" font-weight="bold">· 课堂原理：</tspan>拟合特征加权和；当多维特征高度相关（多重共线性）时，</text><text fill="#CBD5E1" font-size="15" x="80" y="241">　XᵀX 接近奇异，普通最小二乘权重会剧烈震荡甚至崩溃。</text><text fill="#CBD5E1" font-size="15" x="80" y="271"><tspan fill="#F59E0B" font-weight="bold">· 本项目验证：</tspan><tspan fill="#E2E8F0">75 维均线与收益率共线性极强，普通线性回归测试误差</tspan></text><text fill="#CBD5E1" font-size="15" x="80" y="296"><tspan fill="#E2E8F0">　直接翻倍（差 98%）；加 L2 惩罚的 </tspan><tspan fill="#34D399" font-weight="bold">Ridge 岭回归</tspan><tspan fill="#E2E8F0"> 立刻稳住</tspan></text><text fill="#E2E8F0" font-size="15" x="80" y="321">　（7 天误差降 21.6%，在模拟交易回测中更是回撤最小）。</text></g>
+
+  <g id="algo-pca-knn" data-pptx-bounds="654 142 570 242">
+    <rect x="654" y="142" width="570" height="242" rx="12" fill="#162032" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="1.5" />
+    <rect x="654" y="142" width="570" height="5" rx="2" fill="#F59E0B" />
+    <text x="678" y="182" font-size="20" font-weight="bold" fill="#F1F5F9">2. PCA 主成分降维 + KNN 近邻（中长期冠军）</text>
+    <text fill="#CBD5E1" font-size="15" x="678" y="216"><tspan fill="#38BDF8" font-weight="bold">· 课堂原理：</tspan>高维空间有<tspan fill="#F87171" font-weight="bold">“维度灾难”</tspan>——75 维直接算欧氏距离会让样本</text><text fill="#CBD5E1" font-size="15" x="678" y="241">　极度稀疏、距离失效；PCA 通过协方差特征分解，投影到方差最大</text><text fill="#CBD5E1" font-size="15" x="678" y="266">　的正交主成分方向，用更少维度去冗余并滤除小方差噪声。</text><text fill="#CBD5E1" font-size="15" x="678" y="296"><tspan fill="#F59E0B" font-weight="bold">· 本项目表现：</tspan><tspan fill="#E2E8F0">标准化 + PCA 降维后再用 KNN 检索历史相似行情，</tspan></text><text fill="#CBD5E1" font-size="15" x="678" y="321"><tspan fill="#E2E8F0">　一举拿下 </tspan><tspan fill="#34D399" font-weight="bold">7 天（-30.5%）与 30 天（-52.7%）预测第一名</tspan><tspan fill="#E2E8F0">！</tspan></text></g>
+
+  <g id="algo-svm" data-pptx-bounds="56 404 570 246">
+    <rect x="56" y="404" width="570" height="246" rx="12" fill="#162032" stroke="#293548" stroke-width="1" />
+    <text x="80" y="444" font-size="20" font-weight="bold" fill="#F1F5F9">3. 支持向量机（RBF 核 SVR / SVC）</text>
+    <text fill="#CBD5E1" font-size="15" x="80" y="480"><tspan fill="#38BDF8" font-weight="bold">· 课堂原理：</tspan>最大化间隔 2/‖w‖ 提升泛化力；用软间隔系数 C 容忍市场</text><text fill="#CBD5E1" font-size="15" x="80" y="506"><tspan>　噪声点，并借 </tspan><tspan fill="#F1F5F9" font-weight="bold">RBF 高斯核隐式映射至高维</tspan>拟合非线性边界。</text><text fill="#CBD5E1" font-size="15" x="80" y="538"><tspan fill="#F59E0B" font-weight="bold">· 本项目适配：</tspan><tspan fill="#E2E8F0">RBF 核基于距离 ‖x−z‖，严格用训练集参数做标准化；</tspan></text><text fill="#CBD5E1" font-size="15" x="80" y="564"><tspan fill="#E2E8F0">　在 7 天回归上误差降低 </tspan><tspan fill="#34D399" font-weight="bold">22.7%</tspan><tspan fill="#E2E8F0">，位列全部单模型第二。</tspan></text></g>
+
+  <g id="algo-prep-note" data-pptx-bounds="654 404 570 246">
+    <rect x="654" y="404" width="570" height="246" rx="12" fill="#162032" stroke="#293548" stroke-width="1" />
+    
+  <g transform="translate(680, 422) scale(1.08333)" fill="#34D399">
+    <path d="M11.998 2l.118 .007l.059 .008l.061 .013l.111 .034a.993 .993 0 0 1 .217 .112l.104 .082l.255 .218a11 11 0 0 0 7.189 2.537l.342 -.01a1 1 0 0 1 1.005 .717a13 13 0 0 1 -9.208 16.25a1 1 0 0 1 -.502 0a13 13 0 0 1 -9.209 -16.25a1 1 0 0 1 1.005 -.717a11 11 0 0 0 7.531 -2.527l.263 -.225l.096 -.075a.993 .993 0 0 1 .217 -.112l.112 -.034a.97 .97 0 0 1 .119 -.021l.115 -.007zm3.71 7.293a1 1 0 0 0 -1.415 0l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.32 1.497l2 2l.094 .083a1 1 0 0 0 1.32 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="716" y="444" font-size="22" font-weight="bold" fill="#F1F5F9">关键工程细节：防数据泄露的 Pipeline</text>
+    <text fill="#E2E8F0" font-size="16" x="680" y="482">以上三类模型（正则化线性模型、PCA+KNN、核 SVM）全都</text><text fill="#E2E8F0" font-size="16" x="680" y="510"><tspan>对</tspan><tspan fill="#F59E0B" font-weight="bold">特征量纲</tspan>高度敏感：</text><text fill="#CBD5E1" font-size="16" x="680" y="544">· 我们将 StandardScaler 与 PCA 封装进 sklearn Pipeline</text><text fill="#E2E8F0" font-size="16" x="680" y="572"><tspan fill="#CBD5E1">· 每次滚动重训时，</tspan><tspan fill="#34D399" font-weight="bold">均值 μ、标准差 σ 与主成分方向 W 只在当前</tspan></text><text fill="#E2E8F0" font-size="16" x="680" y="600"><tspan fill="#34D399" font-weight="bold">　历史窗口上拟合</tspan><tspan fill="#CBD5E1">，绝不偷看验证集和测试集分布</tspan></text></g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1" />
+    <text x="56" y="694" font-size="14" fill="#94A3B8">另包含 3 个朴素参照基线（持平预测 ŷ=0、历史均值漂移、7 日均线）与无监督 K-Means 市场状态聚类</text>
+  </g>
+</svg>

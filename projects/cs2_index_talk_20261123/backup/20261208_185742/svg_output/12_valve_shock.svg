@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="186" height="28" rx="14" fill="#1E293B"/>
+    <text x="149" y="56" font-size="14" font-weight="bold" fill="#F87171" text-anchor="middle">05 · 市场真相与冲击</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">12 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#F87171"/>
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">真正左右大盘的手：2025-10-22 V 社“合刀”更新冲击</text>
+  </g>
+
+  <g id="shock-kpi" data-pptx-bounds="56 142 368 430">
+    <rect x="56" y="142" width="368" height="430" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <text x="80" y="180" font-size="18" font-weight="bold" fill="#F1F5F9">无预告改写底层稀缺规则</text>
+    <text x="80" y="208" font-size="15" fill="#94A3B8">允许 5 件隐秘红皮汰换合成刀具/手套</text>
+
+    <text x="80" y="252" font-size="15" fill="#CBD5E1">更新后连续两日对数收益：</text>
+    <text x="80" y="310" font-family="Consolas, Microsoft YaHei, monospace" font-size="52" font-weight="bold" fill="#F87171">-57.9%</text>
+    <text x="80" y="368" font-family="Consolas, Microsoft YaHei, monospace" font-size="52" font-weight="bold" fill="#F87171">-35.8%</text>
+    <text x="80" y="406" font-size="16" fill="#34D399" font-weight="bold">第 3 天恐慌超跌反弹 +31.2%</text>
+
+    <line x1="80" y1="430" x2="400" y2="430" stroke="#293548" stroke-width="1"/>
+    <text x="80" y="462" font-size="16" font-weight="bold" fill="#F59E0B">冲击窗口内所有模型集体失灵：</text>
+    <text x="80" y="494" font-size="16" fill="#E2E8F0">· 持平基线误差：<tspan font-family="Consolas, Microsoft YaHei, monospace" font-weight="bold">56.99%</tspan><tspan x="80" dy="28">· LightGBM 误差：</tspan><tspan font-family="Consolas, Microsoft YaHei, monospace" font-weight="bold">58.35%</tspan><tspan x="80" dy="28" fill="#94A3B8">没有任何历史特征能预知官方改规则</tspan></text>
+  </g>
+
+  <g id="shock-chart" data-pptx-bounds="444 142 780 430">
+    <rect x="444" y="142" width="780" height="430" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <image href="../images/dark_shock.png" x="454" y="150" width="760" height="414" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <g id="shock-takeaway" data-pptx-bounds="56 586 1168 68">
+    <rect x="56" y="586" width="1168" height="68" rx="10" fill="#2A1820" stroke="#F87171" stroke-opacity="0.5" stroke-width="1"/>
+    <use data-icon="tabler-filled/flame" x="80" y="606" width="28" height="28" fill="#F87171"/>
+    <text x="120" y="628" font-size="19" fill="#F1F5F9">短暂反弹到 1300 后一路阴跌至 <tspan font-family="Consolas, Microsoft YaHei, monospace" fill="#F87171" font-weight="bold">607</tspan>（较更新前跌去 63%）——<tspan fill="#F59E0B" font-weight="bold">决定饰品价值的不是市场供需，而是 V 社的一行代码</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1"/>
+    <text x="56" y="694" font-size="14" fill="#94A3B8">2025-07 至 2026-01 每 7 天滚动重训测试；加入事件特征与标签截尾只能帮模型在暴跌发生后更快适应新价格中枢</text>
+  </g>
+</svg>

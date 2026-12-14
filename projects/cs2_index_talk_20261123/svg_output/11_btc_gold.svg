@@ -1,63 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
-  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#12161C"/>
-  <g id="hud-frame" data-pptx-role="decoration" data-pptx-bounds="20 20 1240 680" stroke="#F5A623" stroke-opacity="0.6" stroke-width="2">
-    <line x1="24" y1="24" x2="60" y2="24"/><line x1="24" y1="24" x2="24" y2="60"/>
-    <line x1="1220" y1="24" x2="1256" y2="24"/><line x1="1256" y1="24" x2="1256" y2="60"/>
-    <line x1="24" y1="696" x2="60" y2="696"/><line x1="24" y1="660" x2="24" y2="696"/>
-    <line x1="1220" y1="696" x2="1256" y2="696"/><line x1="1256" y1="660" x2="1256" y2="696"/>
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="186" height="28" rx="14" fill="#1E293B"/>
+    <text x="149" y="56" font-size="14" font-weight="bold" fill="#F87171" text-anchor="middle">05 · 市场真相与冲击</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">11 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#F87171"/>
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">跨界对照实验：CS2 饰品会跟着比特币或黄金走吗？</text>
   </g>
-  <g id="header" data-pptx-bounds="56 36 1168 100">
-    <g font-family="Consolas, Microsoft YaHei, monospace" font-size="20">
-      <text x="56" y="62" fill="#F5A623" font-weight="bold">ROUND 11 · 对局：结果与反转</text>
-      <text x="1224" y="62" fill="#8B98A9" text-anchor="end">11 / 17</text>
-    </g>
-    <text x="56" y="116" font-size="44" font-weight="bold" fill="#E6EDF3">币圈和金价：跟 CS2 不熟</text>
+
+  <g id="corr-cards" data-pptx-bounds="56 142 528 510">
+    <rect x="56" y="142" width="528" height="172" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <use data-icon="tabler-filled/coin-bitcoin" x="84" y="168" width="34" height="34" fill="#F59E0B"/>
+    <text x="130" y="193" font-size="21" font-weight="bold" fill="#F1F5F9">比特币 (BTC) · 同日收益率相关系数</text>
+    <text x="84" y="278" font-family="Consolas, Microsoft YaHei, monospace" font-size="68" font-weight="bold" fill="#E2E8F0">-0.023</text>
+    <text x="364" y="272" font-size="16" fill="#94A3B8">加密风险情绪：几乎无关</text>
+
+    <rect x="56" y="330" width="528" height="172" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <use data-icon="tabler-filled/coin" x="84" y="356" width="34" height="34" fill="#F59E0B"/>
+    <text x="130" y="381" font-size="21" font-weight="bold" fill="#F1F5F9">伦敦金现货 (XAU) · 同日收益率相关系数</text>
+    <text x="84" y="466" font-family="Consolas, Microsoft YaHei, monospace" font-size="68" font-weight="bold" fill="#E2E8F0">+0.013</text>
+    <text x="364" y="460" font-size="16" fill="#94A3B8">宏观避险资产：几乎无关</text>
+
+    <rect x="56" y="518" width="528" height="134" rx="12" fill="#162032" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="84" y="556" font-size="20" font-weight="bold" fill="#F59E0B">结论：与外部金融资产完全脱钩</text>
+    <text x="84" y="590" font-size="16" fill="#CBD5E1">把 BTC 和黄金共 12 个特征加进模型后，7 天测试降幅从<tspan x="84" dy="26">30.5% 掉到 25.7%（不再统计显著），黄金在验证集全部帮倒忙。</tspan></text>
   </g>
-  <g id="corr-btc" data-pptx-bounds="56 148 500 166">
-    <use data-icon="tabler-filled/coin-bitcoin" x="56" y="160" width="40" height="40" fill="#F5A623"/>
-    <text x="108" y="190" font-size="28" fill="#E6EDF3">比特币 · 同日收益相关</text>
-    <text x="56" y="280" font-family="Consolas, Microsoft YaHei, monospace" font-size="88" font-weight="bold" fill="#E6EDF3">−0.023</text>
+
+  <g id="effect-header" data-pptx-bounds="612 146 612 64">
+    <text x="624" y="174" font-size="20" font-weight="bold" fill="#F1F5F9">强行加入比特币 + 黄金特征前后（近两年整体优势对比）</text>
+    <rect x="624" y="190" width="16" height="16" rx="3" fill="#38BDF8"/>
+    <text x="648" y="204" font-size="16" fill="#CBD5E1">不加外部资产（最终采用版）</text>
+    <rect x="900" y="190" width="16" height="16" rx="3" fill="#F87171"/>
+    <text x="924" y="204" font-size="16" fill="#CBD5E1">加入比特币 + 黄金特征后</text>
   </g>
-  <g id="corr-gold" data-pptx-bounds="56 316 500 168">
-    <use data-icon="tabler-filled/coin" x="56" y="330" width="40" height="40" fill="#F5A623"/>
-    <text x="108" y="360" font-size="28" fill="#E6EDF3">黄金 · 同日收益相关</text>
-    <text x="56" y="450" font-family="Consolas, Microsoft YaHei, monospace" font-size="88" font-weight="bold" fill="#E6EDF3">0.013</text>
-  </g>
-  <g id="corr-note" data-pptx-bounds="56 486 500 160">
-    <text x="56" y="520" font-size="28" fill="#F5A623" font-weight="bold">几乎为 0：基本脱钩</text>
-    <text x="56" y="566" font-size="20" fill="#E6EDF3">加入后 h=7 KNN 测试降幅 30.5% → 25.7%</text>
-    <text x="56" y="598" font-size="20" fill="#E6EDF3">DM p 0.001 → 0.074，<tspan fill="#E5484D" font-weight="bold">不再显著</tspan></text>
-    <text x="56" y="630" font-size="20" fill="#E6EDF3">黄金：去掉后验证误差 6 个组合全部下降</text>
-  </g>
-  <g id="effect-legend" data-pptx-bounds="620 140 604 30">
-    <rect x="640" y="148" width="18" height="18" fill="#4CC2FF"/>
-    <text x="666" y="164" font-size="20" fill="#E6EDF3">加入前（最终模型）</text>
-    <rect x="880" y="148" width="18" height="18" fill="#E5484D"/>
-    <text x="906" y="164" font-size="20" fill="#E6EDF3">加入比特币 + 黄金后</text>
-  </g>
-  <g id="btc-gold-effect" data-pptx-replace-with="chart" data-pptx-bounds="620 176 604 440" data-pptx-fallback-sha256="623a19d6fd434bc654c498e3bf9e429372ab607d8e6f62c045b756cbc798f82f">
-    <metadata type="application/json">{"name": "btc-gold-effect", "x": 620, "y": 176, "width": 604, "height": 440, "type": "column", "grouping": "clustered", "plot_area": {"x": 640, "y": 190, "width": 560, "height": 370}, "gap_width": 133, "overlap": 0, "categories": ["KNN h=7", "KNN h=30"], "series": [{"name": "加入前（最终模型）", "values": [6.2, 10.1]}, {"name": "加入比特币 + 黄金后", "values": [5.3, 5.4]}], "data_labels": {"show_value": true, "position": "outside_end", "number_format": "0.0\"%\"", "font_size": 20, "bold": true, "color": "#E6EDF3"}, "axes": {"value": {"visible": false, "minimum": 0, "maximum": 12, "major_gridlines": false}, "category": {"visible": true}}, "style": {"colors": ["#4CC2FF", "#E5484D"], "text_color": "#E6EDF3", "axis_color": "#2D3742", "chart_area_fill": "none", "plot_area_fill": "none", "font_size": 20}}</metadata>
+
+  <g id="btc-gold-effect" data-pptx-replace-with="chart" data-pptx-bounds="612 216 612 430" data-pptx-fallback-sha256="dcd18f4646efc31eee5e49fe9fe5cb7249cbd598345550fe07211a0e1c14fc17">
+    <metadata type="application/json">{"name": "btc-gold-effect", "x": 612, "y": 216, "width": 612, "height": 430, "type": "column", "grouping": "clustered", "plot_area": {"x": 640, "y": 240, "width": 556, "height": 340}, "gap_width": 130, "overlap": 0, "categories": ["PCA+KNN (7天预测)", "PCA+KNN (30天预测)"], "series": [{"name": "不加外部资产（最终版）", "values": [6.2, 10.1]}, {"name": "加入比特币 + 黄金后", "values": [5.3, 5.4]}], "data_labels": {"show_value": true, "position": "outside_end", "number_format": "0.0\"%\"", "font_size": 20, "bold": true, "color": "#E2E8F0"}, "axes": {"value": {"visible": false, "minimum": 0, "maximum": 12, "major_gridlines": false}, "category": {"visible": true}}, "style": {"colors": ["#38BDF8", "#F87171"], "text_color": "#E2E8F0", "axis_color": "#334155", "chart_area_fill": "none", "plot_area_fill": "none", "font_size": 18}}</metadata>
     <g id="btc-gold-effect-chartArea">
-      <line id="btc-gold-effect-axis" x1="640" y1="560" x2="1200" y2="560" stroke="#2D3742" stroke-width="1"/>
-      <g font-size="20" fill="#E6EDF3" text-anchor="middle">
-        <text x="780" y="592">KNN h=7</text>
-        <text x="1060" y="592">KNN h=30</text>
+      <line id="btc-gold-effect-axis" x1="640" y1="580" x2="1196" y2="580" stroke="#334155" stroke-width="1"/>
+      <g font-size="18" fill="#E2E8F0" text-anchor="middle">
+        <text x="779" y="614">PCA+KNN (7天预测)</text>
+        <text x="1057" y="614">PCA+KNN (30天预测)</text>
       </g>
-      <!-- chart-plot-area: object=btc-gold-effect | 640,190,1200,560 -->
-      <rect x="700" y="368.8" width="80" height="191.2" fill="#4CC2FF"/>
-      <rect x="780" y="396.6" width="80" height="163.4" fill="#E5484D"/>
-      <rect x="980" y="248.6" width="80" height="311.4" fill="#4CC2FF"/>
-      <rect x="1060" y="393.5" width="80" height="166.5" fill="#E5484D"/>
-      <g font-family="Consolas, Microsoft YaHei, monospace" font-size="20" font-weight="bold" fill="#E6EDF3" text-anchor="middle">
-        <text x="740" y="358">6.2%</text>
-        <text x="820" y="386">5.3%</text>
-        <text x="1020" y="238">10.1%</text>
-        <text x="1100" y="383">5.4%</text>
+      <!-- chart-plot-area: object=btc-gold-effect | 640,240,1196,580 -->
+      <rect x="703" y="404.3" width="76" height="175.7" fill="#38BDF8"/>
+      <rect x="779" y="429.8" width="76" height="150.2" fill="#F87171"/>
+      <rect x="981" y="293.8" width="76" height="286.2" fill="#38BDF8"/>
+      <rect x="1057" y="427.0" width="76" height="153.0" fill="#F87171"/>
+      <g font-family="Consolas, Microsoft YaHei, monospace" font-size="20" font-weight="bold" fill="#E2E8F0" text-anchor="middle">
+        <text x="741" y="392">6.2%</text>
+        <text x="817" y="418">5.3%</text>
+        <text x="1019" y="282">10.1%</text>
+        <text x="1095" y="415">5.4%</text>
       </g>
     </g>
   </g>
-  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 664 1168 42">
-    <line x1="56" y1="672" x2="1224" y2="672" stroke="#2D3742" stroke-width="1"/>
-    <text x="56" y="696" font-size="16" fill="#8B98A9">右图：近两年整体（2025-01 起）MAPE 相对持平基线的降幅；最终模型不纳入比特币、黄金特征</text>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1"/>
+    <text x="56" y="694" font-size="14" fill="#94A3B8">很多人以为游戏饰品像“虚拟黄金/加密资产”，实验证明它并不受宏观资金面驱动——真正左右它的是游戏厂商自己</text>
   </g>
 </svg>

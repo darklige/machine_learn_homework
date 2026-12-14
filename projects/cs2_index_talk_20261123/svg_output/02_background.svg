@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="176" height="28" rx="14" fill="#1E293B"/>
+    <text x="144" y="56" font-size="14" font-weight="bold" fill="#F59E0B" text-anchor="middle">01 · 选题与行情背景</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">02 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#F59E0B"/>
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">为什么选 CS2 饰品市场做机器学习大作业？</text>
+  </g>
+
+  <g id="index-panel" data-pptx-bounds="56 142 752 510">
+    <rect x="56" y="142" width="752" height="510" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <text x="84" y="180" font-size="20" font-weight="bold" fill="#F1F5F9">SteamDT CS2 饰品大盘指数：三年翻倍又腰斩的真实行情</text>
+    <text x="84" y="206" font-size="15" fill="#94A3B8">年化波动率高达 50%，既有日常量价规律，又有剧烈的政策突发冲击</text>
+
+    <g id="index-3y-grid" stroke="#26334D" stroke-width="1">
+      <line x1="116" y1="240" x2="776" y2="240"/>
+      <line x1="116" y1="340" x2="776" y2="340"/>
+      <line x1="116" y1="440" x2="776" y2="440"/>
+      <line x1="116" y1="540" x2="776" y2="540"/>
+    </g>
+    <line x1="116" y1="566" x2="776" y2="566" stroke="#475569" stroke-width="1"/>
+    <g font-family="Consolas, Microsoft YaHei, monospace" font-size="14" fill="#94A3B8">
+      <text x="106" y="245" text-anchor="end">1800</text>
+      <text x="106" y="345" text-anchor="end">1400</text>
+      <text x="106" y="445" text-anchor="end">1000</text>
+      <text x="106" y="545" text-anchor="end">600</text>
+      <text x="140" y="590" text-anchor="middle">2024-01</text>
+      <text x="360" y="590" text-anchor="middle">2025-01</text>
+      <text x="580" y="590" text-anchor="middle">2026-01</text>
+      <text x="756" y="590" text-anchor="middle">2026-11</text>
+    </g>
+    <path id="index-3y-line" d="M116.0 476.0 L125.0 458.0 L135.0 465.0 L146.0 462.0 L158.0 466.0 L170.0 444.0 L182.0 434.0 L195.0 429.0 L208.0 422.0 L220.0 412.0 L232.0 424.0 L245.0 435.0 L258.0 432.0 L272.0 436.0 L285.0 432.0 L298.0 430.0 L312.0 431.0 L326.0 435.0 L340.0 431.0 L354.0 425.0 L368.0 421.0 L382.0 410.0 L396.0 392.0 L410.0 374.0 L422.0 356.0 L430.0 318.0 L435.0 253.0 L440.0 360.0 L452.0 326.0 L464.0 330.0 L476.0 315.0 L488.0 350.0 L500.0 332.0 L512.0 296.0 L524.0 282.0 L535.0 274.0 L537.5 272.0 L539.0 526.0 L542.0 468.0 L550.0 392.0 L562.0 360.0 L574.0 374.0 L586.0 388.0 L598.0 412.0 L610.0 404.0 L622.0 406.0 L634.0 424.0 L646.0 448.0 L658.0 478.0 L670.0 462.0 L682.0 472.0 L694.0 482.0 L706.0 494.0 L718.0 502.0 L730.0 518.0 L744.0 526.0 L760.0 534.0 L776.0 538.0" fill="none" stroke="#F59E0B" stroke-width="2.8" stroke-linejoin="round"/>
+    <line x1="537.5" y1="234" x2="537.5" y2="566" stroke="#F87171" stroke-width="1.6" stroke-dasharray="6,4"/>
+    <circle cx="435" cy="253" r="5.5" fill="#F59E0B"/>
+    <circle cx="776" cy="538" r="5.5" fill="#F87171"/>
+    <text x="424" y="256" font-size="15" font-weight="bold" fill="#F59E0B" text-anchor="end">最高 1747.5 (2025.05)</text>
+    <text x="548" y="256" font-size="15" font-weight="bold" fill="#F87171">2025.10.22 合刀规则更新</text>
+    <text x="548" y="554" font-size="14" fill="#F87171">两天暴跌后反弹再阴跌</text>
+    <text x="792" y="468" font-size="15" font-weight="bold" fill="#F87171" text-anchor="end">三年新低 607.4 (-65%)</text>
+    <text x="84" y="630" font-size="14.5" fill="#94A3B8">核心悬念：既有日常技术走势、又会被官方补丁瞬间改写的市场，机器学习能预测多准？</text>
+  </g>
+
+  <g id="agenda-panel" data-pptx-bounds="832 142 392 510">
+    <rect x="832" y="142" width="392" height="222" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <use data-icon="tabler-filled/device-gamepad-2" x="856" y="164" width="26" height="26" fill="#38BDF8"/>
+    <text x="892" y="185" font-size="20" font-weight="bold" fill="#F1F5F9">选题的三个出发点</text>
+    <text x="856" y="224" font-size="16" fill="#E2E8F0">1. <tspan font-weight="bold" fill="#38BDF8">贴近生活</tspan>：身边同学都在聊 CS2 饰品涨跌<tspan x="856" dy="34">2. </tspan><tspan font-weight="bold" fill="#F59E0B">数据扎实</tspan>：量价、在线人数与赛事更新齐全<tspan x="856" dy="34">3. </tspan><tspan font-weight="bold" fill="#34D399">现实追问</tspan>：把游戏饰品当“理财”靠谱吗？</text>
+
+    <rect x="832" y="380" width="392" height="272" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <text x="856" y="416" font-size="20" font-weight="bold" fill="#F1F5F9">今日汇报脉络</text>
+    <text x="856" y="456" font-size="16" fill="#E2E8F0"><tspan font-family="Consolas, Microsoft YaHei, monospace" fill="#F59E0B" font-weight="bold">01</tspan>　多源数据采集与 75 维特征踩坑<tspan x="856" dy="36" font-family="Consolas, Microsoft YaHei, monospace" fill="#F59E0B" font-weight="bold">02</tspan><tspan>　课上经典算法原理与本项目适配</tspan><tspan x="856" dy="36" font-family="Consolas, Microsoft YaHei, monospace" fill="#F59E0B" font-weight="bold">03</tspan><tspan>　回归、分类与 SHAP 归因结果深挖</tspan><tspan x="856" dy="36" font-family="Consolas, Microsoft YaHei, monospace" fill="#F59E0B" font-weight="bold">04</tspan><tspan>　比特币黄金对照、V 社冲击与回测</tspan><tspan x="856" dy="36" font-family="Consolas, Microsoft YaHei, monospace" fill="#F59E0B" font-weight="bold">05</tspan><tspan>　Web 演示系统与个人真实账单彩蛋</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1"/>
+    <text x="56" y="694" font-size="14" fill="#94A3B8">研究目标：从计划书的单品预测调整为更具代表性的 SteamDT 饰品大盘指数（北京时间日收盘序列）</text>
+  </g>
+</svg>

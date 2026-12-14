@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <defs>
+    <clipPath id="clip-phone"><polygon points="76,158 332,158 332,534 76,534"/></clipPath>
+  </defs>
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0F172A"/>
+
+  <g id="header" data-pptx-bounds="56 32 1168 96">
+    <rect x="56" y="36" width="196" height="28" rx="14" fill="#1E293B"/>
+    <text x="154" y="56" font-size="14" font-weight="bold" fill="#F59E0B" text-anchor="middle">06 · 系统实现与现实复盘</text>
+    <text x="1224" y="56" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#94A3B8" text-anchor="end">16 / 17</text>
+    <rect x="56" y="80" width="6" height="36" rx="3" fill="#F87171"/>
+    <text x="76" y="111" font-size="36" font-weight="bold" fill="#F1F5F9">当真金白银像<tspan fill="#F87171">欢乐豆</tspan>一样跌的时候……</text>
+  </g>
+
+  <g id="phone-drop" data-pptx-bounds="56 142 608 446">
+    <rect x="56" y="142" width="608" height="446" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <rect x="72" y="154" width="264" height="384" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+    <image href="../images/meme_huanledou_drop.png" x="76" y="98" width="256" height="556" preserveAspectRatio="xMidYMid meet" clip-path="url(#clip-phone)"/>
+
+    <text x="364" y="198" font-size="20" font-weight="bold" fill="#F1F5F9">无涂装蝴蝶刀 · 近 30 天走势</text>
+    <text x="364" y="238" font-family="Consolas, Microsoft YaHei, monospace" font-size="24" fill="#94A3B8">¥7,200 → ¥5,400</text>
+    <text x="364" y="346" font-family="Consolas, Microsoft YaHei, monospace" font-size="88" font-weight="bold" fill="#F87171">-25%</text>
+    <text x="364" y="404" font-size="22" font-weight="bold" fill="#F1F5F9">短短一个月蒸发四分之一</text>
+    <text x="364" y="444" font-size="16" fill="#CBD5E1">几千块钱像输欢乐豆一样往下掉，<tspan x="364" dy="28">没有任何基本面支撑，也没处讲理。</tspan></text>
+    <text x="76" y="566" font-size="15" fill="#94A3B8">所谓“硬通货原皮刀”，照样扛不住大盘单边阴跌</text>
+  </g>
+
+  <g id="kurumi-card" data-pptx-bounds="684 142 540 446">
+    <rect x="684" y="142" width="540" height="446" rx="12" fill="#162032" stroke="#293548" stroke-width="1"/>
+    <image href="../images/meme_kurumi.png" x="702" y="158" width="504" height="283" preserveAspectRatio="xMidYMid meet"/>
+    <text x="706" y="484" font-size="23" font-weight="bold" fill="#F1F5F9">老实赚钱是很枯燥——</text>
+    <text x="706" y="524" font-size="24" font-weight="bold" fill="#F59E0B">输钱确实不枯燥，但会让你非常焦躁。</text>
+    <text x="706" y="564" font-size="16" fill="#94A3B8">千万别相信在游戏饰品市场里能“轻松暴富”</text>
+  </g>
+
+  <g id="student-quote" data-pptx-bounds="56 602 1168 56">
+    <rect x="56" y="602" width="1168" height="56" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect x="56" y="602" width="6" height="56" rx="3" fill="#F87171"/>
+    <text x="84" y="637" font-size="20" fill="#F1F5F9">别等生活费套进去才想起那句大学生痛悟：<tspan fill="#F87171" font-weight="bold">“事到如今，最对不起的就是父母。”</tspan></text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 666 1168 38">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1E293B" stroke-width="1"/>
+    <text x="56" y="694" font-size="14" fill="#94A3B8">把饰品回归到游戏皮肤本身的娱乐属性，喜欢就买来自己玩，别加杠杆、别囤货炒作</text>
+  </g>
+</svg>

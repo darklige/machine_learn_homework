@@ -1,0 +1,14 @@
+﻿=== CS2 饰品大盘指数预测 · 课堂展示 U 盘使用说明 ===
+
+本压缩包包含：
+1. CS2饰品大盘预测_期末汇报版.pptx —— 最终汇报 PPT（共 18 页，已新增第 6~7 页数据预处理流程）
+2. 交互式 Streamlit 预测与解释演示系统（对应 PPT 第 16 页，原第 14 页）：
+   - 主程序：src/app.py（及依赖模块 src/common.py, src/features.py, src/models.py）
+   - 依赖数据与预训练模型：data/processed/daily.csv、data/raw/events_manual.csv、outputs/models/、outputs/predictions/、outputs/tables/
+
+【课堂演示启动方式】
+- Windows 教室电脑：解压到桌面后，双击「启动演示系统_Windows.bat」即可自动检查依赖并在浏览器打开 http://localhost:8501
+- macOS / Linux 电脑：在解压目录终端执行 bash run_app.sh（或 streamlit run src/app.py）
+
+【温馨提示】
+- 若教室讲台电脑未安装 Python 或无法联网安装依赖，建议直接用自己的笔记本电脑外接 HDMI/投影仪展示，或提前在有网环境下运行一次 bat 完成依赖安装。
